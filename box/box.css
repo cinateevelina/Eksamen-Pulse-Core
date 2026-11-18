@@ -1,0 +1,420 @@
+
+
+.box-section{
+    width: 100%;
+    height: 700px;
+    position: relative;
+    background-color: #3D6B4F;
+}
+
+
+.box{
+    width: 575px;
+    height: 300px;
+
+    background-color: rgb(52, 223, 74);
+    border-radius: 10px;
+    box-shadow: 10px 10px 22px black;
+    position: relative;
+
+background:
+    radial-gradient(
+      circle at center,
+      rgb(52, 223, 74) 0%,
+      #15943f 50%,
+      #000000 150%);
+      left: 100px;
+      top: 50px;
+      transform: rotate(-5deg)
+}
+
+.fitbit {
+    width: 80px;
+    height: 80px;
+    position: absolute;
+    left: 12px;
+    top: 3px;
+    filter: drop-shadow(8px 8px 5px rgba(0, 0, 0, 0.5));
+    
+}
+.fitbit:hover {
+    transform: scale(1.08);
+    transition: transform 0.2s ease;
+}
+
+.iphone {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    left: 480px;
+    top: 14px;
+    filter: drop-shadow(7px 6px 3px rgba(0, 0, 0, 1))
+}
+
+
+.iphone:hover {
+    transform: scale(1.08);
+    transition: transform 0.2s ease;
+}
+
+.wifi {
+    width: 80px;
+    height: 80px;
+    position: absolute;
+    top: 215px;
+    left: 175px;
+    filter: drop-shadow(6px 6px 3px rgba(0, 0, 0, 0.5))
+}
+
+
+.wifi:hover {
+    transform: scale(1.08);
+    transition: transform 0.2s ease;
+}
+
+.map-line1 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(90deg);
+    position: absolute;
+    top: 100px;
+    left: 35px;
+
+}
+
+.map-line2 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(90deg);
+    position: absolute;
+    top: 150px;
+    left: 35px;
+
+}
+
+.map-line3 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(90deg);
+    position: absolute;
+    top: 200px;
+    left: 35px;
+}
+
+.map-line4 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(50deg);
+    position: absolute;
+    top: 245px;
+    left: 50px;
+}
+
+.map-line5 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(15deg);
+    position: absolute;
+    top: 275px;
+    left: 93px;
+}
+
+.map-line6 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(-10deg);
+    position: absolute;
+    top: 275px;
+    left: 145px;
+}
+
+.map-line7 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(-70deg);
+    position: absolute;
+    top: 200px;
+    left: 230px;
+}
+
+.map-line8 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(-105deg);
+    position: absolute;
+    top: 150px;
+    left: 235px;
+}
+
+
+.map-line9 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(-130deg);
+    position: absolute;
+    top: 103px;
+    left: 210px;
+}
+
+.map-line10 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(-90deg);
+    position: absolute;
+    top: 60px;
+    left: 190px;
+}
+
+.map-line11 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(-55deg);
+    position: absolute;
+    top: 17px;
+    left: 200px;
+}
+
+.map-line12 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(180deg);
+    position: absolute;
+    top: 2px;
+    left: 240px;
+}
+
+.map-line13 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(210deg);
+    position: absolute;
+    top: 16px;
+    left: 285px;
+}
+
+.map-line14 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(245deg);
+    position: absolute;
+    top: 55px;
+    left: 315px;
+}
+
+.map-line15 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(265deg);
+    position: absolute;
+    top: 105px;
+    left: 325px;
+}
+
+.map-line16 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(250deg);
+    position: absolute;
+    top: 155px;
+    left: 335px;
+}
+
+.map-line17 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(245deg);
+    position: absolute;
+    top: 200px;
+    left: 353px;
+}
+
+.map-line18 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(220deg);
+    position: absolute;
+    top: 240px;
+    left: 385px;
+}
+
+.map-line19 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(180deg);
+    position: absolute;
+    top: 255px;
+    left: 430px;
+}
+
+.map-line20 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(145deg);
+    position: absolute;
+    top: 240px;
+    left: 478px;
+}
+
+.map-line21 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(115deg);
+    position: absolute;
+    top: 205px;
+    left: 510px;
+}
+
+.map-line22 {
+    width: 40px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(65deg);
+    position: absolute;
+    top: 160px;
+    left: 510px;
+}
+
+.map-line23 {
+    width: 30px;
+    height: 4px; ;
+    background-color: rgb(6, 6, 6);
+    border-radius: 10px;
+    transform: rotate(90deg);
+    position: absolute;
+    top: 120px;
+    left: 505px;
+}
+
+.circle1 {
+    width: 400px;
+    height: 200px;
+    background-color:#000000;
+    border-radius: 50%;
+    position: absolute;
+    top: 350px;
+    left: -100px;
+    box-shadow: 12px 12px 7px rgba(0, 0, 0, 0.3);
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.circle2 {
+    width: 400px;
+    height: 200px;
+    background-color:#000000;
+    border-radius: 50%;
+    position: absolute;
+    top: 400px;
+    left: 350px;
+    box-shadow: 12px 12px 7px rgba(0, 0, 0, 0.3);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;;
+}
+
+.circle3 {
+    width: 400px;
+    height: 200px;
+    background-color:#000000;
+    border-radius: 50%;
+    position: absolute;
+    top: 100px;
+    left: 600px;
+    box-shadow: 12px 12px 7px rgba(0, 0, 0, 0.3);
+
+        display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;;
+}
+
+.circle1,
+.circle2,
+.circle3{
+    padding: 30px 40px;
+    text-align: center;
+}
+
+
+.bracelet{
+    width: 400px;
+    position: absolute;
+    top:100px;
+    left: 950px
+}
+
+
+.phone{
+    width: 250px;
+    height: auto;
+
+    position: absolute;
+    right: 40px;
+    top: 33%;
+    transform: perspective(800px) rotateY(-15deg) rotateZ(5deg);
+
+    filter: drop-shadow(15px 20px 12px rgba(0, 0, 0, 0.5));
+}
+
+.circle-number{
+    font-size: 50px;
+    font-weight: bold;
+    color: rgb(52, 223, 74);
+    margin-bottom: 10px;
+}
