@@ -77,3 +77,8 @@
     text-decoration: none; /*FJERNER UNDERSTREGNINGEN PÅ LINKET NÅR MAN HOVER OVER KNAPPEN*/
     border: 1px solid white; 
 }
+
+/*HOVER PÅ INDKØBSKURV*/
+.cart-button:hover img {
+content: url("../img/header/carton-icon-hover.svg"); /*ÆNDRER IKONET NÅR MAN HOVER OVER KURVEN*/
+}
