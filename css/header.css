@@ -1,12 +1,23 @@
-*{
-padding: 0;
-margin:0;
-box-sizing: border-box;
+
+.header{ /* BAGGRUNDSFARVE, STØRRELSE OG POSITION AF HEADEREN - CLASS-SELECTOR, DER REFERERE TIL HEADER I HTML */
+    background-color: #005A52E6;
+    width: 100%; /*HEADEREN FYLDER HELE BREDDEN AF SKÆRMEN*/
+    height: 80px; /*HØJDEN FRA FIGMA DESIGNET*/
+    position: sticky; /*HEADEREN ER STICKY, SÅ DEN FØLGER MED NÅR MAN SCROLLER NED AF SIDEN*/
+    top: 0; /*HEADEREN ER FASTGJORT TIL TOPPEN AF SKÆRMEN*/
+    z-index: 99; /*LIGGER FORREST*/
 }
 
-.header{
-    background-color:rgb(80, 157, 103)
+/*PLACERING AF ELEMENTERNE I HEADEREN - FLEXBOX*/
+.navbar {
+    display:flex; /*PLACERER ELEMENTERNE VANDRET*/
+    align-items: center;
+    justify-content: space-between; /*FORDELER DEN LEDIGE PLADS MELLEM ELEMENTERNE*/
+    height: 100%;
+    padding: 0 20px; /*INGEN AFSTAND I TOPPEN OG BUNDEN, MEN 20PX I HVER SIDE*/
 }
+
+
 
 body {
     font-family: Arial, Helvetica, sans-serif;
@@ -15,11 +26,6 @@ body {
     padding: 0;
 }
 
-header {
-    padding: 20px;
-    text-align: center;
-    border-bottom: 1px solid #ccc;
-}
 
 .navbar{
    background-color: black;
