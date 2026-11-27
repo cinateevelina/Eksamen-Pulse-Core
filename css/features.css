@@ -28,8 +28,58 @@
     color: #005A52;
 }
 
+/*PLACERING AF KORTENE*/
+.features-carousel {
+    display: flex; /*PLACERER KORTENE VANDRET*/
+    gap: 24px;
+    overflow-x: auto; /*MULIGGØR SCROLLING*/
+    margin-top: 40px; /*AFSTAND MELLEM OVERUNDERSKRIFTEN OG KORTENE*/
+    padding: 0 5%; /*SAMME VENSTRE JUSTERING SOM OVERSKRIFTEN*/
+}
 
+/*STYLINGEN AF FEATUREKORT*/
+.feature-card {
+    margin: 0;
+    position: relative;
+    flex: 0 0 auto;
+    background-color: white;
+    border-radius: 20px;
+    padding: 12px;
+    width: 400px;
+}
 
+/*STYLING AF BILLEDERNE*/
+.features-header img {
+    width: 100px;
+    max-width: none;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+
+/*PLACERING AF TEKST PÅ FEATUREKORT*/
+.feature-card figcaption{
+    padding: 20px 12px;
+    text-align: left;
+    position: static;
+    transform: none;
+    white-space: normal;
+}
+
+/*STYLING AF KORTETS OVERSKRIFT*/
+.feature-card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #005A52; 
+    margin-bottom: 8px;
+}
+
+/*STYLING AF KORTETS BESKRIVELSE*/
+.feature-card p {
+    font-size: 16px;
+    font-weight: 400;
+    color: black;
+}
 
 
 
@@ -57,31 +107,11 @@ hr {
     transform: scale(1.05); 
 }
 
-.features-header img {
-    width: 500px;
-    height: 700px;
-    border-radius: 5%;
-}
 
-figure{
-    margin: 0;
-    position: relative;
-    flex: 0 0 auto;
-}
 
-figcaption{
-    font-size: 20px;
-    font-weight: bold;
-    position: absolute;
-    bottom: 30px;
-    color: white;
-    padding: 10px;
-    text-align: center;
-    left: 50%;
-    transform: translate(-50%);
-    white-space: nowrap;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-}
+
+
+
 
 figcaption span{
     display: block;
