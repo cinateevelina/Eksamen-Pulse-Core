@@ -9,8 +9,6 @@
 h1{
     font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     font-size: 4.5rem;
-    text-align: center;
-    margin: 20px auto 0;
     color: white !important;
 
 }
@@ -47,14 +45,6 @@ hr {
     width: 500px;
     height: 700px;
     border-radius: 5%;
-}
-
-main {
-    display: flex;
-    gap: 20px;
-    overflow-x: auto;
-    overflow-y: hidden;
-    padding: 10px;
 }
 
 figure{
