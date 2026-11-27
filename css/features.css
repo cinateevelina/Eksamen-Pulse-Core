@@ -81,6 +81,51 @@
     color: black;
 }
 
+/* KNAPPEN MED PLUS */
+.feature-card button {
+    position: absolute;
+    bottom: 30px;
+    right: 24px;
+
+    width: 44px;
+    height: 44px;
+
+    border-radius: 50%;
+    border: 1px solid transparent;
+
+    background-color: #005A52;
+    color: white;
+
+    font-size: 30px;
+    cursor: pointer;
+    font-weight: 400;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: 0.2s ease; /*SKABER EN BLØD OVERGANG MELLEM DEFAULT OG HOVER*/
+}
+
+/*HOVER EFFEKT PÅ + KNAPPEN*/
+.feature-card button:hover { /*EN PSEUDOKLASSE, DER AKTIVERES, NÅR MUSEN HOLDES OVER ELEMENTET*/
+    background-color: #B6FF5C;
+    color: white;
+}
+
+/*PLACERING AF FEATURES-IKONER*/
+.features-icons {
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+.features-icons img {
+    width: 650px;
+    height: auto;
+    max-width: 100%;
+}
+
 
 
 
@@ -118,26 +163,7 @@ figcaption span{
     /* DENNE GØR AT TEKSTEN ER UNDER HINANDEN*/ 
 }
 
-/* KNAPPEN MED PLUS */
-figure button{
-    position: absolute;
-    bottom: 30px;
-    right: 30px;
 
-    width: 40px;
-    height: 40px;
-
-    border-radius: 50%;
-    border: none;
-
-    background-color: white;
-    color: black;
-
-    font-size: 35px;
-    cursor: pointer;
-
-    bottom: 20px;
-}
 
 figure button:hover { 
     transform: scale(1.2)
