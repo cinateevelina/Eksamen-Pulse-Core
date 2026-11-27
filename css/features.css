@@ -1,26 +1,42 @@
 
+/*FEATURES-SEKTION*/
+.features-section {
+    background-color: #E2EDE5;
+    width: 100%;
+    min-height:1024px;
+    padding: 100px 0;
+}
 
-.features-header{
-    background-color: black;
-    text-align: center;
+/*PLACERING AF OVERSKRIFT OG TEKST*/
+.features-header {
+    text-align: left;
+    margin-left: 5%; /* SKABER EN UDVNEDIG AFSTAND FRA VENSTRE SIDE PÅ 5% */
+}
+
+/*STYLING AF OVERSKRIFT*/
+.features-header h2 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #005A52;
+    margin-bottom: 16px;
+}
+
+/*STYLING AF TEKSTEN*/
+.features-header p {
+    font-size: 26px;
+    font-weight: 400;
+    color: #005A52;
 }
 
 
-h1{
-    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    font-size: 4.5rem;
-    color: white !important;
 
-}
 
-h2 {
-    font-size: 2.0rem;
-    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    margin-top: 3%;
-    text-align: center;
-    margin-bottom: 20px;
-    color: white !important;
-}
+
+
+
+
+
+
 
 hr {
     margin-bottom: 50px;
