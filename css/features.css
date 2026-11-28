@@ -149,7 +149,7 @@
 
 /*STYLING AF TILBAGEKNAPPEN*/
 #close-feature-dialog {
-    background-color: none;
+    background-color: transparent;
     border: none;
     color: #005A52;
     font-family: inherit;
@@ -171,38 +171,3 @@
 
 
 
-hr {
-    margin-bottom: 50px;
-}
-
-.menu-button{
-    background-color: rgb(8, 64, 14);
-    color: white;
-    border: none;
-    border-radius: 20px;
-
-    font-size: 30px;
-    padding: 10px 90px;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-}
-
-.menu-button:hover { 
-    transform: scale(1.05); 
-}
-
-
-
-
-
-
-
-figcaption span{
-    display: block;
-    /* DENNE GØR AT TEKSTEN ER UNDER HINANDEN*/ 
-}
-
-
-
-figure button:hover { 
-    transform: scale(1.2)
-}
