@@ -1,0 +1,47 @@
+
+/*SPECIFIKATIONSSEKTION*/
+.specifications-section {
+background-color: #CEE0E1;
+width: 100%;
+min-height: 1024px;
+padding: 100px 0;
+}
+
+/*PLACERING AF OVERSKRIFT OG TEKST*/
+.specifications-header {
+    text-align: left;
+    margin-left: 5%; /* SKABER EN UDVNEDIG AFSTAND FRA VENSTRE SIDE PÅ 5% */
+}
+
+/*STYLING AF OVERSKRIFT*/
+.specifications-header h2 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #005A52;
+    margin-bottom: 16px;
+}
+
+/*STYLING AF TEKSTEN*/
+.specifications-header p {
+    font-size: 26px;
+    font-weight: 400;
+    color: #005A52;
+}
+
+/*CONTAINER TIL PRODUKT OG SPECIFIKATIONER*/
+.specifications-content {
+    position: relative;
+    width: 90%;
+    height: 650px;
+    margin: 60px auto 0;
+}
+
+/*PLACERING AF ARMBÅNDENE*/
+.spec-bracelets {
+    position: absolute;
+    width: 34%; /*ARMBÅNDENE FYLDER 34% AF CONTAINERENS BREDDE*/
+    height: auto;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /*CENTRERER SELVE BILLEDET*/
+}
