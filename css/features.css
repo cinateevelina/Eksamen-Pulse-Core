@@ -126,6 +126,44 @@
     max-width: 100%;
 }
 
+/*STYLING AF UDDYBENDE BOKS*/
+.feature-dialog {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    border: none;
+    background-color: white;
+}
+
+/*PLACERING OG STØRRELSE AF FEATUREBESKRIVELSE*/
+.feature-dialog img#dialog-image {
+    width: 75%; /*BILLEDET FYLDER 75% AF DIALOGENS BREDDE*/
+    height: auto; /*BEVARER BILLEDETS ORIGINALE PROPORTIONER*/
+    display: block;
+    margin: 0 auto; /*CENTRERER BILLEDET VANDRET*/
+}
+
+/*STYLING AF TILBAGEKNAPPEN*/
+#close-feature-dialog {
+    background-color: none;
+    border: none;
+    color: #005A52;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    margin-left: 5%;
+    margin-top: 40px;
+}
+
+/*HOVER EFFEKT PÅ TILBAGEKNAPPEN*/
+#close-feature-dialog:hover {
+     color: #B6FF5C;
+     text-decoration: underline;
+}
 
 
 
