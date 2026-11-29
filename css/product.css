@@ -60,6 +60,29 @@
     cursor: pointer; /*MUSMARKØREN ÆNDRES TIL EN HÅND*/
 }
 
+/*STYLING AF FARVECIRKLERNE*/
+.color-circle {
+    display: block;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+}
+
+/*GRAPHITE BLACK*/
+.color-circle.black {
+    background-color: #2F2E2F;
+}
+
+/*FOREST GREEN*/
+.color-circle.green {
+    background-color: #384735;
+}
+
+/*TITANIUM GREY*/
+.color-circle.grey {
+    background-color: #7A7B7B;
+}
+
 /*MARKERING AF DEN VALGTE FARVE*/
 .color-option.selected .color-circle {
     transform: scale(1.2); /*FORSTØRRER DEN VALGTE CIRKEL MED 20%*/
@@ -90,7 +113,7 @@
     width: 260px;
     height: 56px;
     border-radius: 12px;
-    border: 1px transparent; /*RESERVERER PLADS TIL KANTEN VED HOVER*/
+    border: 1px solid transparent; /*RESERVERER PLADS TIL KANTEN VED HOVER*/
     font-family: inherit;
     font-size: 20px;
     font-weight: 700;
