@@ -1,51 +1,65 @@
 
-
-.bracelet-section h2{
-    color:black !important;
-    text-align: center;
-    font-size: 80px;
-    margin-bottom: 10px;
-    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-}
-
-.products{
-    display: flex;
-    justify-content: center;
-    gap: 50px;
-    margin-top: 30px;
-}
-
-.product{
-    width: 350px;
-    text-align: center;
-}
-
-.product.img{
+/*PRODUKTSEKTION*/
+.bracelet-section {
+    background-color: #E2EDE5;
     width: 100%;
-    height: auto;
+    min-height:1024px;
+    padding: 100px 0;
 }
 
-.product h3{
-    color: black;
-    font-size: 25px;
-    margin-top: 20px;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-}
-
-.product p{
-    color: black;
-    font-size: 20px;
-    margin-top: 10px;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-}
-
-.bracelet-section p{
-    font-size: 25px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+/*PLACERING AF OVERSKRIFT OG TEKST*/
+.product-header {
     text-align: center;
-    align-items: center;
-    margin-bottom: 10px;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
+
+/*STYLING AF OVERSKRIFT*/
+.product-header h2 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #005A52;
+    margin-bottom: 16px;
+}
+
+/*STYLING AF TEKSTEN*/
+.product-header p {
+    font-size: 26px;
+    font-weight: 400;
+    color: #005A52;
+}
+
+/*PLACERING AF PRODUKTBILLEDE - DET GRØNNE ARMBÅND*/
+#product-image {
+    display: block;
+    width: 280px;
+    height: 400px;
+    object-fit: contain;
+    margin: 48px auto 32px; /*48 AFSTAND TIL UNDEROVERSKRIFTEN*/ /*AUTO - CENTRERER BILLEDET I MIDTEN VANDRET*/ /*32 AFSTAND TIL FARVEVARIANTERNE*/
+}
+
+/*PLACERING AF DE 3 FARVEVARIANTER*/
+.color-options {
+    display: flex; /*PLACERER FARVEVARIANTERNE VED SIDEN AF HINANDEN VANDRET*/
+    justify-content: space-around;
+    width: 891px; /*CONTAINERENS BREDDE - SAMME SOM I FIGMA*/
+    margin: 0 auto;
+    max-width: 90%;
+}
+
+/*PLACERING OG UDSEENDE AF FARVE-KNAPPERNE*/
+.color-option {
+    display: flex; /*GØR HVER FARVEKNAP TIL EN FLEXBOX CONTAINER*/
+    flex: 1; /*KNAPPERNE FÅR LIGE MEGET PLADS*/
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    background: none;
+    border: none;
+    font-family: inherit; /*ARVER SKRIFTTYPEN*/
+    font-size: 26px;
+    font-weight: 700;
+    cursor: pointer; /*MUSMARKØREN ÆNDRES TIL EN HÅND*/
+}
+
+
+
+
