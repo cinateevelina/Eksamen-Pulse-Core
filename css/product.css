@@ -51,7 +51,7 @@
     flex: 1; /*KNAPPERNE FÅR LIGE MEGET PLADS*/
     flex-direction: column;
     align-items: center;
-    gap: 12px;
+    gap: 32px;
     background: none;
     border: none;
     font-family: inherit; /*ARVER SKRIFTTYPEN*/
@@ -59,6 +59,51 @@
     font-weight: 700;
     cursor: pointer; /*MUSMARKØREN ÆNDRES TIL EN HÅND*/
 }
+
+/*MARKERING AF DEN VALGTE FARVE*/
+.color-option.selected .color-circle {
+    transform: scale(1.2); /*FORSTØRRER DEN VALGTE CIRKEL MED 20%*/
+    outline: 2px solid #005A52; /*MARKERINGSRINGEN*/
+    outline-offset: 4px; /*SKABER AFSTAND*/
+}
+
+/*PLACERING AF PRIS OG SHOW NOW KNAP*/
+.product-purchase {
+    display: flex;
+    flex-direction: column; /*PLACERING UNDER HINANDEN*/
+    align-items: center;
+    gap: 16px;
+    margin-top: 40px; /*AFSTAND MELLEM FARVERNE OG PRISEN*/
+}
+
+/*STYLING AF 1.299 DKK*/
+.product-price {
+    font-size: 28px;
+    font-weight: 700;
+    color: #005A52;
+}
+
+/*STYLING AF SHOP NOW KNAPPEN*/
+#shop-now-button {
+    background-color: #B6FF5C;
+    color:#005A52;
+    width: 260px;
+    height: 56px;
+    border-radius: 12px;
+    border: 1px transparent; /*RESERVERER PLADS TIL KANTEN VED HOVER*/
+    font-family: inherit;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/*HOVER EFFEKTEN PÅ SHOP NOW KNAPPEN*/
+#shop-now-button:hover {
+    background-color: #005A52;
+    color: white;
+    border: 1px solid #B6FF5C;
+}
+
 
 
 
