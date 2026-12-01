@@ -61,12 +61,56 @@
 /*STYLING AF BLUETOOTH IKON*/
 .bluetooth-icon {
     width: 36px;
+    height: 48px;
 }
 
 /*STYLING AF CONNECTION LINJE*/
 .connection-line {
     width: 100%;
     max-width: 849px;
+}
+
+/*PLACERING AF DE 3 BOKSE*/
+.app-cards {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    width: 1008px;
+    max-width: 90%;
+    margin: 128px auto 0;
+}
+
+/*STYLING AF INFORMATIONSKORT*/
+.app-card {
+    width: 320px;
+    min-height: 170px;
+    background-color: #20574F;
+    border-radius: 24px;
+    padding: 12px;
+}
+
+/*STYLING AF NUMRENE*/
+.app-number {
+    display: block;
+    font-size: 36px;
+    font-weight: 700;
+    color: #B6FF5C;
+    margin-bottom: 16px;
+}
+
+/*OVERSKRIFTEN*/
+.app-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 16px;
+}
+
+/*TEKSTEN*/
+.app-card p {
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
 }
 
 
