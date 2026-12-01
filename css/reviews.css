@@ -1,0 +1,49 @@
+
+/*REVIEWS-SEKTION*/
+.reviews-section {
+    background-color: #CEE0E1;
+    width: 100%;
+    min-height: 624px;
+    padding: 100px 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/*OVERSKRIFT OG TEKST*/
+.reviews-header {
+    text-align: center;
+}
+
+/*STYLING AF OVERSKRIFT*/
+.reviews-header h2 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #005A52;
+    margin-bottom: 16px;
+}
+
+/*STYLING AF TEKSTEN*/
+.reviews-header p {
+    font-size: 26px;
+    font-weight: 400;
+    color: #005A52;
+}
+
+/*ANMELDELSESKARRUSEL*/
+.reviews-carousel {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    margin: 56px auto 0; /*SKABER AFSTAND TIL OVERSKRIFTEN OG CENTRERER CONTAINEREN*/
+    width: 1329px;
+    max-width: 90%;
+}
+
+/*ANMELDELSESKORT*/
+.review-card {
+    width: 322px;
+    height: auto; /*BEVARER BILLEDETS ORIGINALE PROPORTIONER*/
+    flex: 0 0 auto; /*FORHINDRER KORTENE I AT VOKSE ELLER BLIVE MINDRE*/
+}
