@@ -1,0 +1,79 @@
+
+/*FAQ-SEKTION*/
+.faq-section {
+    background-color: #E2EDE5;
+    width: 100%;
+    min-height:1024px;
+    padding: 100px 0;
+}
+
+/*PLACERING AF OVERSKRIFT OG TEKST*/
+.faq-header {
+    text-align: center;
+}
+
+/*STYLING AF OVERSKRIFT*/
+.faq-header h2 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #005A52;
+    margin-bottom: 16px;
+}
+
+/*STYLING AF TEKSTEN*/
+.faq-header p {
+    font-size: 26px;
+    font-weight: 400;
+    color: #005A52;
+}
+
+/*PLACERING AF FAQ-SPØRGSMÅLENE*/
+.faq-list {
+    display: flex;
+    flex-direction: column; /*PLACERER SPØRGSMÅLENE UNDER HINANDEN*/
+    gap: 12px;
+    width: 900px;
+    max-width: 90%; /*TILPASSER BREDDEN TIL MINDRE SKÆRME*/
+    margin: 56px auto 0; /*AFSTANDEN TIL UNDERTEKSTEN*/
+}
+
+/*STYLING AF FAQ ELEMENTER*/
+.faq-item {
+    background-color: white;
+    border-radius: 12px;
+}
+
+/*STYLING AF KNAPPER*/
+.faq-question {
+    display: flex;
+    justify-content: space-between; /*PLACERING AF SPØRGSMÅL OG IKON I HVER SIN SIDE*/
+    align-items: center;
+    width: 100%; /*KNAPPEN FYLDER HELE BOKSENS BREDDE*/
+    min-height: 72px;
+    padding: 10px 24px; /*INDVENDIG AFSTAND*/
+    background: none;
+    border: none;
+    font-family: inherit;
+    font-size: 20px;
+    font-weight: 500;
+    color: #005A52;
+    text-align: left;
+    cursor: pointer;
+}
+
+/*STYLING AF SVARENE*/
+.faq-answer {
+    color: #374151;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.4; /*LINJEHØJDE PÅ 140%*/
+    padding: 0 24px 20px; /*LUFT I SIDERNE OG BUNDEN*/
+}
+
+/*STYLING AF + IKON*/
+.faq-icon {
+    font-size: 40px;
+    font-weight: 400;
+    color: #005A52;
+    line-height: 1; /*UNDGÅR UNØDVENDIG LODRET PLADS*/
+}
