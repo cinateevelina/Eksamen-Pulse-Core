@@ -10,7 +10,7 @@
 <!--GOOGLE FONTS-->
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <!--CSS-->
 <link rel="stylesheet" href="css/global.css">
@@ -28,13 +28,14 @@
 
 
 <body> 
+
     <!--HEADER-->
     <header class="header" id="header">
         <nav class="navbar">
 
     <!-- LOGO -->
     <a href="#hero" class="logo">
-        <img src="img/header/logo-og-tekst.svg" alt="pulse logo">
+        <img src="img/header/logo-og-tekst.svg" alt="Pulse logo">
     </a> <!--a ANVENDES NÅR BRUGEREN SKAL NAVIGERE TIL EN ANDEN SIDE ELLER SEKTION-->
 
     <!--NAVIGATIONS LINKS-->
@@ -45,14 +46,17 @@
     <!--INDKØBSKURV-->
     <button class="cart-button" id="cart-button" aria-label="Open shopping cart">
     <img src="img/header/carton-icon.svg" alt="">
-    </button>
+
+        </button>
     </div>
 </nav>
+
 </header>
 
 
 <main>
-    <!--HERO SECTION-->
+
+<!--HERO SECTION-->
     <section class="hero-section" id="hero">
 
     <!--BAGGRUNDSVIDEO-->
@@ -62,7 +66,7 @@
 
     <!--TEKST OG KNAP-->
     <div class="hero-content">
-        <h1>WATCH-OUT FOR <br> YOUR HEALTH</h1>
+        <h1>WATCH OUT FOR <br> YOUR HEALTH</h1>
 
         <p>Track your activity, monitor your heart rate and understand your recovery</p>
 
@@ -72,12 +76,12 @@
     </div>
 
     <!--PRODUKTBILLEDE-->
-    <img class="hero-bracelets" src="img/hero/bracelets.svg" alt="PULSE Core armbånd i tre forskellige farver">
+    <img class="hero-bracelets" src="img/hero/bracelets.svg" alt="PULSE Core bracelets in 3 different colors">
+
 </section>
 
 
-
-    <!--FEATURES SEKTION-->
+<!--FEATURES SEKTION-->
     <section class="features-section" id="features">
     
     <!--OVERSKRIFT OG TEKST-->
@@ -91,7 +95,7 @@
 
     <!--KORT 1-->
     <figure class="feature-card">
-        <img src="img/features/activity-card.svg" alt="Personer der løber">
+        <img src="img/features/activity-card.svg" alt="People running">
 
         <figcaption>
             <h3>ACTIVITY TRACKING</h3>
@@ -104,7 +108,7 @@
 
     <!--KORT 2-->
     <figure class="feature-card">
-        <img src="img/features/heart-rate-card.svg" alt="Person der cykler">
+        <img src="img/features/heart-rate-card.svg" alt="A person cycling">
 
         <figcaption>
             <h3>HEART RATE</h3>
@@ -117,7 +121,7 @@
 
     <!--KORT 3-->
     <figure class="feature-card">
-        <img src="img/features/recovery-card.svg" alt="Person som ligger ned">
+        <img src="img/features/recovery-card.svg" alt="A person lying down">
 
         <figcaption>
             <h3>RECOVERY</h3>
@@ -130,7 +134,7 @@
 
     <!--KORT 4-->
     <figure class="feature-card">
-        <img src="img/features/water-resistant-card.svg" alt="Person der svømmer">
+        <img src="img/features/water-resistant-card.svg" alt="A person swimming">
 
         <figcaption>
             <h3>WATER RESISTANT</h3>
@@ -140,20 +144,20 @@
         <button data-feature="water-resistant" aria-label="Read more about water resistance">+</button>
 
     </figure>
-    </div>
+</div>
 
     <!--FEATURE-IKONER-->
     <div class="features-icons">
         <img src="img/features/features-ikoner.svg" alt="Activity tracking, heart rate, recovery and water resistance"> 
-    </div>
+</div>
 
     
     <!--UDDYBENDE FEATURESEKTION-->
-    <dialog id="feature-dialog" class="feature-dialog"> <!--DIALOG INDEHOLDER DEN UDDYBENDE FEATUREINFORMATION-->
+    <dialog id="feature-dialog" class="feature-dialog" aria-label="Feature details"> <!--DIALOG INDEHOLDER DEN UDDYBENDE FEATUREINFORMATION-->
 
-         <!--NAVIGATION I FEATUREN SEKTION-->
+         <!--NAVIGATION I FEATURE SEKTION-->
     <header class="header">
-        <nav class="navbar">
+    <nav class="navbar">
 
     <!-- LOGO -->
     <a href="#hero" class="logo">
@@ -177,7 +181,9 @@
             ← BACK TO FEATURES
         </button>
 
-        <img id="dialog-image" alt="">
+        <img id="dialog-image"
+            src="img/features/activity-description.svg"
+            alt="Information about activity tracking">
     </dialog>
 
 </section>
@@ -186,14 +192,14 @@
 <!--PRODUKT OG SPECIFIKATIONER - SEKTION 3-->
    <section class="specifications-section" id="specifications">
 
-<!--OVERSKRIFT OG TEKST-->
+    <!--OVERSKRIFT OG TEKST-->
     <div class="specifications-header">
         <h2>MORE THAN JUST TRACKING</h2>
         <p>Performance, battery and design - in one.</p>
     </div>
 
-<!--PRODUKT OG SPECIFIKATIONER-->
-<div class="specifications-content">
+    <!--PRODUKT OG SPECIFIKATIONER-->
+    <div class="specifications-content">
 
         <img class="spec-battery" src="img/specifications/battery.svg" alt="Up to 10 days of battery life">
 
@@ -208,11 +214,10 @@
         <img class="spec-charging" src="img/specifications/charging.svg" alt="Charges via a magnetic USB-C dock">
 
         <img class="spec-bracelets" src="img/specifications/bracelets.svg" alt="PULSE Core in three different colors">
-</div>
-    </section>
 
+    </div>
 
-
+</section>
 
 
 <!--SEKTION 4 - FIND YOUR FIT-->
@@ -222,7 +227,7 @@
     <div class="product-header">
         <h2>FIND YOUR FIT</h2>
         <p>One band. Three colors. Your style.</p>
-</div>
+    </div>
 
     <!--PRODUKTBILLEDE-->
     <img id="product-image" src="img/product/forest-green.svg" alt="PULSE Core in forest green"> <!--DEN DER VISES SOM START PRODUKTET-->
@@ -246,31 +251,30 @@
     <button class="color-option" data-color="titanium grey" aria-pressed="false"> 
         <span class="color-circle grey"></span>
         Titanium grey
-    </button>
-</div>
+</button>
+
+    </div>
 
     <!--PRIS OG KØBSKNAP-->
     <div class="product-purchase">
         <p class="product-price">1.299 DKK</p>
         <button id="shop-now-button">Shop now</button>
-</div>
+    </div>
+
 </section>
 
 
-
-
-
 <!--SEKTION 5 - MEET THE PULSE APP-->
-    <section class="app-section" id="app">
+<section class="app-section" id="app">
 
-<!--OVERSKRIFT-->
-<div class="app-header">
+    <!--OVERSKRIFT-->
+    <div class="app-header">
     <h2>MEET THE PULSE APP</h2>
     <p>Stay motivated. Track your progress. Reach your goals.</p>
-</div>
+    </div>
 
-<!--FORBINDELSER-->
-<div class="app-connection">
+    <!--FORBINDELSER-->
+    <div class="app-connection">
 
     <img class="app-bracelet" src="img/app/bracelet.svg" alt="PULSE Core bracelet">
 
@@ -282,47 +286,45 @@
         <img class="app-phone" src="img/app/phone.svg" alt="PULSE App phone">
 </div>
 
-<!--DE 3 INFORMATIONSKORT-->
-<div class="app-cards">
+    <!--DE 3 INFORMATIONSKORT-->
+    <div class="app-cards">
 
-<!--DET FØRSTE KORT-->
+    <!--DET FØRSTE KORT-->
     <article class="app-card"> <!--ARTICLE PRÆSENTERER HVERT SELVSTÆNDIGT INFORMATIONSKORT-->
         <span class="app-number">01</span>
         <h3>TRACK</h3>
         <p>PULSE Core tracks your activity, health and recovery throughout the day. </p>
     </article>
 
-<!--DET ANDET KORT-->
+    <!--DET ANDET KORT-->
     <article class="app-card">
         <span class="app-number">02</span> <!--SPAN GØR DET MULIGT AT STYLE NUMMERET SEPARAT-->
         <h3>SYNC</h3>
         <p>Your data syncs with the PULSE App via Bluetooth.</p>
     </article>
 
-<!--DET TREDJE KORT-->
+    <!--DET TREDJE KORT-->
     <article class="app-card">
         <span class="app-number">03</span>
         <h3>EXPLORE</h3>
         <p>View your progress, set daily goals, earn badges and take on challenges.</p>
     </article>
 
-</div>
+    </div>
+
 </section>
 
 
-
-
-
 <!--SEKTION 6 - FREQUENTLY ASKED QUESTIONS-->
-    <section class="faq-section" id="faq">
+<section class="faq-section" id="faq">
 
-<!--OVERSKRIFT-->
+    <!--OVERSKRIFT-->
     <div class="faq-header">
         <h2>FREQUENTLY ASKED QUESTIONS</h2>
         <p>Everything you need to know about PULSE CORE.</p>
     </div>
 
-<!--SPØRGSMÅL OG SVAR-->
+    <!--SPØRGSMÅL OG SVAR-->
     <div class="faq-list">
 
         <!--SPØRGSMÅL 1-->
@@ -345,7 +347,7 @@
         <div class="faq-item">
 
             <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2"> 
-                Is PULSE CORE waterproof?
+                Is PULSE CORE water-resistant?
                 
                 <span class="faq-icon" aria-hidden="true">+</span> 
             </button>
@@ -424,14 +426,15 @@
 
 </section>
 
-<!--SEKTION 7 REVIEWS-->
-    <section class="reviews-section" id="reviews">
 
-        <!--OVERSKRIFT OG TEKST-->
-        <div class="reviews-header">
-            <h2>WHAT OUR USERS SAY</h2>
-            <p>Discover what makes PULSE Core part of everyday life.</p>
-        </div>
+<!--SEKTION 7 REVIEWS-->
+<section class="reviews-section" id="reviews">
+
+    <!--OVERSKRIFT OG TEKST-->
+    <div class="reviews-header">
+        <h2>WHAT OUR USERS SAY</h2>
+        <p>Discover what makes PULSE Core part of everyday life.</p>
+    </div>
 
         <!--REVIEW KORTENE-->
         <div class="reviews-carousel">
@@ -505,13 +508,13 @@
     </div>
 </div>
 
-<!--SOCIALE MEDIER-->
+    <!--SOCIALE MEDIER-->
     <div class="footer-socials">
         <img class="instagram" src="img/footer/instragram-icon.png" alt="Instagram">
 
         <img class="facebook" src="img/footer/facebook-icon.png" alt="Facebook">
 
-        <img class="youtube" src="img/footer/youtube-icon.png" alt="Youtube">
+        <img class="youtube" src="img/footer/youtube-icon.png" alt="YouTube">
 
     </div>
 
@@ -528,13 +531,12 @@
 
    
 
-<dialog class="shopping-cart" id="cart">
+<dialog class="shopping-cart" id="cart" aria-label="Shopping cart">
 </dialog>
 
 <!--JAVASCRIPT-->
 <script src="javascript/product.js"></script>
 <script src="javascript/faq.js"></script>
-<script src="javascript/reviews.js"></script>
 <script src="javascript/cart.js"></script>
 <script src="javascript/features.js"></script>
 
