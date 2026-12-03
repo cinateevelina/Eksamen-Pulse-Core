@@ -1,6 +1,6 @@
 
 .header{ /* BAGGRUNDSFARVE, STØRRELSE OG POSITION AF HEADEREN - CLASS-SELECTOR, DER REFERERE TIL HEADER I HTML */
-    background-color: #005A52E6;
+    background-color: #005A52E6; /*E6 SKABER EN OPACITY PÅ 90%*/
     width: 100%; /*HEADEREN FYLDER HELE BREDDEN AF SKÆRMEN*/
     height: 80px; /*HØJDEN FRA FIGMA DESIGNET*/
     position: sticky; /*HEADEREN ER STICKY, SÅ DEN FØLGER MED NÅR MAN SCROLLER NED AF SIDEN*/
@@ -56,7 +56,7 @@
 
 /*HOVER PÅ NAVIGATIONSLINKS*/
 .nav-links a:hover {
-    color:#C6FF55; /*ÆNDRER FARVEN PÅ TEKSTEN NÅR MAN HOVER OVER LINKET*/
+    color:#B6FF5C; /*ÆNDRER FARVEN PÅ TEKSTEN NÅR MAN HOVER OVER LINKET*/
     text-decoration: underline; /*UNDERSTREGER LINKET NÅR MAN HOVER OVER DET*/
 }
 
@@ -68,6 +68,7 @@
     border-radius: 20px; /*RUNDING AF KNAPPEN*/
     text-decoration: none; /*FJERNER UNDERSTREGNINGEN PÅ LINKET*/
     border: 1px solid transparent; /*FJERNER BORDEREN, SÅ KNAPPEN IKKE HAR EN KANT*/
+    font-weight: 600;
 }
 
 /*HOVER PÅ SHOP-KNAP*/

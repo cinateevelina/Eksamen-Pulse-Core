@@ -34,7 +34,7 @@
 
 /*STYLING AF HERO OVERSKRIFT*/
 .hero-content h1 {
-   font-size: 72px;
+   font-size: 64px;
    font-weight: 700; /*TEKSTENS TYKKELSE*/
    line-height: 1.1; /*AFSTAND MELLEM LINJERNE*/
    text-align: left;
@@ -45,12 +45,17 @@
 
 /*STYLING AF HERO TEKST*/
 .hero-content p {
-   font-size: 35px;
+   font-size: 24px;
    font-weight: 600;
    line-height: 1.2;
    max-width: 700px;
    margin: 0;
    padding: 0;
+}
+
+/*FREMHÆVER EN DEL AF HERO-OVERSKRIFTEN*/
+.hero-highlight {
+   color:#B6FF5C;
 }
 
 /*STYLING AF EXPLORE KNAP*/
@@ -61,7 +66,7 @@
    padding: 14px 32px; /*LUFT INDE I KNAPPEN*/
    border-radius: 20px; 
    font-size: 18px;
-   font-weight: 400;
+   font-weight: 600;
    text-decoration: none;
    margin-top: 15px;
 

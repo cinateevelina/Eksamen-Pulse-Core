@@ -49,53 +49,53 @@ padding: 100px 0;
 /*PLACERING AF BATTERI*/
 .spec-battery {
     position: absolute;
-    width: 25%;
+    width: 31.33%;
     top: 0;
-    left: 15%;
+    left: 8.33%;
 }
 
 /*PLACERING AF IOS OG ANDROID*/
 .spec-compatibility {
     position: absolute;
-    width: 28%;
+    width: 30.95%;
     top: 0;
-    right: 15%;
+    right: 8.33%;
 }
 
 /*PLACERING AF SLIM DESIGN*/
 .spec-design {
     position: absolute;
-    width: 23%;
+    width: 31.50%;
     height: auto;
     top: 50%;
-    left: 0;
+    left: 0.62;
     transform: translateY(-50%);
 }
 
 /*PLACERING AF BLUETOOTH*/
 .spec-bluetooth {
     position: absolute;
-    width: 25%;
+    width: 26.16%;
     height: auto;
     top: 50%;
-    right: 0;
+    right: 4.8%;
     transform: translateY(-50%);
 }
 
 /*PLACERING AF UDSKIFTELIG REM*/
 .spec-straps {
     position: absolute;
-    width: 28%;
+    width: 27.31%;
     height: auto;
     bottom: 0;
-    left: 15%;
+    left: 8.33%;
 }
 
 /*PLACERING AF MAGNETISK OPLADNING*/
 .spec-charging {
     position: absolute;
-    width: 28%;
+    width: 25.69%;
     height: auto;
     bottom: 0;
-    right: 15%;
+    right: 8.3%;
 }

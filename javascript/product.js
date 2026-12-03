@@ -1,8 +1,6 @@
 "use strict";
 
-//HENTER HTML-ELEMENTER
-const productImage = document.querySelector("#product-image"); //HENTER DET ENE PRODUKTBILLEDE //PRODUCTIMAGE - VARIABEL
-const colorButtons = document.querySelectorAll(".color-option"); //HENTER ALLE 3 FARVEKNAPPER //COLORBUTTONS - VARIABEL
+
 
 
 //ARRAY MED DE 3 FORSKELLIGE FARVER
@@ -26,6 +24,10 @@ const productVariants = [ //VARIABLENS NAVN
     },
 ];
 
+//HENTER HTML-ELEMENTER
+const productImage = document.querySelector("#product-image"); //HENTER DET ENE PRODUKTBILLEDE //PRODUCTIMAGE - VARIABEL
+const colorButtons = document.querySelectorAll(".color-option"); //HENTER ALLE 3 FARVEKNAPPER //COLORBUTTONS - VARIABEL
+
 //REGISTRERING AF KLIK
 //GENNEMGÅR ALLE 3 FARVEKNAPPER
 colorButtons.forEach(button => { //COLORBUTTONS - INDEHOLDER DE 3 FARVER //FOREACH - GENNEMGÅR HVER ENKEL FARVEKNAP
@@ -48,7 +50,7 @@ colorButtons.forEach(button => { //COLORBUTTONS - INDEHOLDER DE 3 FARVER //FOREA
         //FJERNE DEN TIDLIGERE MARKERING
         colorButtons.forEach(colorButton => {
             colorButton.classList.remove("selected");
-            colorButton.setAttribute("aria-pressed", "false");
+            colorButton.setAttribute("aria-pressed", "false"); //IKKE NØDVENDIGT 
         });
 
         //TILFØJER MARKERING TIL DEN VALGTE FARVE
