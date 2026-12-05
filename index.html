@@ -94,97 +94,120 @@
     <div class="features-carousel">
 
     <!--KORT 1-->
-    <figure class="feature-card">
+    <article class="feature-card">
+
+        <!--FORSIDEN AF KORTET-->
+        <div class="feature-front" hidden>
         <img src="img/features/activity-card.svg" alt="People running">
 
-        <figcaption>
             <h3>ACTIVITY TRACKING</h3>
             <p>Track every move. See your progress.</p>
-        </figcaption>
 
-        <button data-feature="activity" aria-label="Read more about activity tracking">+</button> 
+        <button class="feature-open" type="button">+</button>
+    </div>
 
-    </figure>
+        <!--BAGSIDEN AF KORTET-->
+        <div class="feature-back">
+            <img src="img/features/activity-icon.svg" alt="">
+
+            <h3>ACTIVITY TRACKING</h3>
+            <p>Track every move. See your progress.</p>
+
+            <p>PULSE Core automatically tracks activities like running, cycling, walking and strength training, measuring calories, distance and workout intensity.</p>
+
+            <p>Follow your daily activity, set personal goals and monitor your progress to stay motivated.</p>
+
+            <button class="feature-close" type="button">-</button>
+        </div>
+    </article>
 
     <!--KORT 2-->
-    <figure class="feature-card">
+    <article class="feature-card">
+
+        <!--FORSIDEN AF KORTET-->
+        <div class="feature-front" hidden>
         <img src="img/features/heart-rate-card.svg" alt="A person cycling">
 
-        <figcaption>
-            <h3>HEART RATE</h3>
-            <p>Train smarter. Know your limits.</p>
-        </figcaption>
+        <h3>HEART RATE</h3>
+        <p>Train smarter. Know your limits.</p>
 
-        <button data-feature="heart-rate" aria-label="Read more about heart rate">+</button>
+        <button class="feature-open" type="button">+</button>
+    </div>
 
-    </figure>
+        <!--BAGSIDEN AF KORTET-->
+        <div class="feature-back">
+            <img src="img/features/heart-rate-icon.svg" alt="">
+
+        <h3>HEART RATE</h3>
+        <p>Train smarter. Know your limits.</p>
+
+        <p>Stay connected to your body with PULSE Core. Monitor your heart rate throughout the day and during workouts.</p>
+
+        <p>Understand your training intensity, discover patterns and make every workout count.</p>
+
+        <button class="feature-close" type="button">-</button>
+    </div>
+</article>
+        
 
     <!--KORT 3-->
-    <figure class="feature-card">
+    <article class="feature-card">
+
+        <!--FORSIDEN AF KORTET-->
+        <div class="feature-front" hidden>
         <img src="img/features/recovery-card.svg" alt="A person lying down">
 
-        <figcaption>
-            <h3>RECOVERY</h3>
-            <p>Recover better. Perform stronger.</p>
-        </figcaption>
+        <h3>RECOVERY</h3>
+        <p>Recover better. Perform stronger.</p>
 
-         <button data-feature="recovery" aria-label="Read more about recovery">+</button>
-         
-    </figure>
+        <button class="feature-open" type="button">+</button>
+    </div>
+
+        <!--BAGSIDEN AF KORTET-->
+        <div class="feature-back">
+            <img src="img/features/recovery-icon.svg" alt="">
+
+        <h3>RECOVERY</h3>
+        <p>Recover better. Perform stronger.</p>
+
+        <p>Give your body the rest it deserves with PULSE Core. Keep track of your sleep and recovery to better understand when your body needs a break.</p>
+
+        <p>Discover your recovery patterns, find a healthy balance between activity and rest, and feel ready for your next challenge.</p>
+
+        <button class="feature-close" type="button">-</button>
+    </div>
+</article>
 
     <!--KORT 4-->
-    <figure class="feature-card">
+    <article class="feature-card">
+
+        <!--FORSIDEN AF KORTET-->
+        <div class="feature-front" hidden>
         <img src="img/features/water-resistant-card.svg" alt="A person swimming">
 
-        <figcaption>
-            <h3>WATER RESISTANT</h3>
-            <p>Ready for every challenge.</p>
-        </figcaption>
+        <h3>WATER RESISTANT</h3>
+        <p>Ready for every challenge.</p>
 
-        <button data-feature="water-resistant" aria-label="Read more about water resistance">+</button>
-
-    </figure>
-</div>
-
-    <!--FEATURE-IKONER-->
-    <div class="features-icons">
-        <img src="img/features/features-ikoner.svg" alt="Activity tracking, heart rate, recovery and water resistance"> 
-</div>
-
-    
-    <!--UDDYBENDE FEATURESEKTION-->
-    <dialog id="feature-dialog" class="feature-dialog" aria-label="Feature details"> <!--DIALOG INDEHOLDER DEN UDDYBENDE FEATUREINFORMATION-->
-
-         <!--NAVIGATION I FEATURE SEKTION-->
-    <header class="header">
-    <nav class="navbar">
-
-    <!-- LOGO -->
-    <a href="#hero" class="logo">
-        <img src="img/header/logo-og-tekst.svg" alt="pulse logo">
-    </a> <!--a ANVENDES NÅR BRUGEREN SKAL NAVIGERE TIL EN ANDEN SIDE ELLER SEKTION-->
-
-    <!--NAVIGATIONS LINKS-->
-    <div class="nav-links">
-        <a href="#features">Features</a>
-        <a href="#product" class="shop-button">Shop</a>
-    
-    <!--INDKØBSKURV-->
-    <button class="cart-button" id="features-cart-button" aria-label="Open shopping cart">
-    <img src="img/header/carton-icon.svg" alt="">
-    </button>
+        <button class="feature-open" type="button">+</button>
     </div>
-</nav>
-</header>
+       
+        <!--BAGSIDEN AF KORTET-->
+         <div class="feature-back">
+            <img src="img/features/water-resistant-icon.svg" alt="">
 
-        <button id="close-feature-dialog"> 
-            ← BACK TO FEATURES
-        </button>
+        <h3>WATER RESISTANT</h3>
+        <p>Ready for every challenge.</p>
 
-        <img id="dialog-image"
-            src="img/features/activity-description.svg"
-            alt="Information about activity tracking">
-    </dialog>
+        <p>With 5 ATM water resistance, PULSE Core is designed to handle rain, showers and swimming.</p>
+
+        <p>Stay focused on what matters without worrying about splashes, sweat or unexpected weather.</p>
+
+        <button class="feature-close" type="button">-</button>
+        </div>
+
+        </article>
+
+    </div>
 
 </section>
 
@@ -321,7 +344,7 @@
     <!--OVERSKRIFT-->
     <div class="faq-header">
         <h2>FREQUENTLY ASKED QUESTIONS</h2>
-        <p>Everything you need to know about PULSE CORE.</p>
+        <p>Everything you need to know about PULSE Core.</p>
     </div>
 
     <!--SPØRGSMÅL OG SVAR-->
@@ -337,7 +360,7 @@
             </button>
 
             <div class="faq-answer" id="faq-answer-1" hidden>
-                <p>PULSE CORE offers up to 10 days of battery life and comes with a magnetic USB-C charging dock.</p>
+                <p>PULSE Core offers up to 10 days of battery life and comes with a magnetic USB-C charging dock.</p>
             </div>
 
         </div>
@@ -347,13 +370,13 @@
         <div class="faq-item">
 
             <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2"> 
-                Is PULSE CORE water-resistant?
+                Is PULSE Core water-resistant?
                 
                 <span class="faq-icon" aria-hidden="true">+</span> 
             </button>
 
             <div class="faq-answer" id="faq-answer-2" hidden>
-                <p>PULSE CORE is water-resistant up to 5 ATM, making it suitable for rain, showers and swimming.</p>
+                <p>PULSE Core is water-resistant up to 5 ATM, making it suitable for rain, showers and swimming.</p>
             </div>
 
         </div>
@@ -363,13 +386,13 @@
         <div class="faq-item">
 
             <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3"> 
-                Is PULSE CORE compatible with my phone?
+                Is PULSE Core compatible with my phone?
                 
                 <span class="faq-icon" aria-hidden="true">+</span> 
             </button>
 
             <div class="faq-answer" id="faq-answer-3" hidden>
-                <p>Yes! PULSE CORE connects to the PULSE App on iOS and Android devices via Bluetooth 5.3.</p>
+                <p>Yes! PULSE Core connects to the PULSE App on iOS and Android devices via Bluetooth 5.3.</p>
             </div>
 
         </div>
@@ -385,7 +408,7 @@
             </button>
 
             <div class="faq-answer" id="faq-answer-4" hidden>
-                <p>Yes! PULSE CORE features interchangeable silicone straps and is available in three colors: Graphite Black, Titanium Grey and Forest Green.</p>
+                <p>Yes! PULSE Core features interchangeable silicone straps and is available in three colors: Graphite Black, Titanium Grey and Forest Green.</p>
             </div>
 
         </div>
@@ -395,15 +418,15 @@
         <div class="faq-item">
 
             <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-5"> 
-                What activities can PULSE CORE track?
+                What activities can PULSE Core track?
                 
                 <span class="faq-icon" aria-hidden="true">+</span> 
             </button>
 
             <div class="faq-answer" id="faq-answer-5" hidden>
-                <p>PULSE CORE automatically tracks running, cycling, walking and strength training, including distance, calories and workout intensity.</p>
+                <p>PULSE Core automatically tracks running, cycling, walking and strength training, including distance, calories and workout intensity.</p>
             </div>
-
+ 
         </div>
 
 
@@ -411,13 +434,13 @@
         <div class="faq-item">
 
             <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-6"> 
-                Does PULSE CORE track my sleep?
+                Does PULSE Core track my sleep?
                 
                 <span class="faq-icon" aria-hidden="true">+</span> 
             </button>
 
             <div class="faq-answer" id="faq-answer-6" hidden>
-                <p>Yes! PULSE CORE tracks your sleep quality, resting heart rate and recovery to help you plan your next workout.</p>
+                <p>Yes! PULSE Core tracks your sleep quality, resting heart rate and recovery to help you plan your next workout.</p>
             </div>
 
         </div>

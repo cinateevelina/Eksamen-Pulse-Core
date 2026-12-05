@@ -4,13 +4,18 @@
     background-color: #E2EDE5;
     width: 100%;
     min-height:1024px;
-    padding: 100px 0;
+    padding: 145px 0 100px;
+
+    /*BAGGRUNDSMØNSTER*/
+    background-image: url("../img/features/background.svg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 /*PLACERING AF OVERSKRIFT OG TEKST*/
 .features-header {
-    text-align: left;
-    margin-left: 5%; /* SKABER EN UDVNEDIG AFSTAND FRA VENSTRE SIDE PÅ 5% */
+    text-align: center;
 }
 
 /*STYLING AF OVERSKRIFT*/
@@ -31,10 +36,10 @@
 /*PLACERING AF KORTENE*/
 .features-carousel {
     display: flex; /*PLACERER KORTENE VANDRET*/
-    gap: 24px;
+    gap: 32px;
     overflow-x: auto; /*MULIGGØR SCROLLING*/
     margin-top: 40px; /*AFSTAND MELLEM OVERUNDERSKRIFTEN OG KORTENE*/
-    padding: 0 5%; /*SAMME VENSTRE JUSTERING SOM OVERSKRIFTEN*/
+    padding: 0 5%; 
 }
 
 /*STYLINGEN AF FEATUREKORT*/
@@ -46,24 +51,25 @@
     border-radius: 20px;
     padding: 12px;
     width: 400px;
+    height: 526px;
 }
 
-/*STYLING AF BILLEDERNE*/
-.features-header img {
-    width: 100px;
-    max-width: none;
+/*STYLING AF BILLEDET PÅ FORSIDEN*/
+.feature-front img {
+    width: 100%;
     height: auto;
-    display: block;
+    display: block; 
     border-radius: 12px;
 }
 
-/*PLACERING AF TEKST PÅ FEATUREKORT*/
-.feature-card figcaption{
-    padding: 20px 12px;
-    text-align: left;
-    position: static;
-    transform: none;
-    white-space: normal;
+/*PLACERING AF TEKST PÅ FORSIDEN*/
+.feature-front h3{
+    margin-top: 20px;
+    margin-left: 12px;
+}
+
+.feature-front p {
+    margin-left: 12px;
 }
 
 /*STYLING AF KORTETS OVERSKRIFT*/
@@ -81,7 +87,37 @@
     color: black;
 }
 
-/* KNAPPEN MED PLUS */
+/*STYLING AF BAGSIDEN*/
+.feature-back {
+    padding: 24px;
+    height: 100%;
+    text-align: left;
+}
+
+/*STYLING AF IKONET PÅ BAGSIDEN*/
+.feature-back img {
+    width: 36px;
+    height: auto;
+    display: block;
+    margin-bottom: 16px;
+}
+
+/*OVERSKRIFT PÅ BAGSIDEN*/
+.feature-back h3 {
+    text-align: left;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+/*TEKST PÅ BAGSIDEN*/
+.feature-back p {
+    margin-bottom: 16px;
+    line-height: 1.3;
+    color: #293B35;
+}
+
+/* STYLING AF + OG - KNAPPER */
 .feature-card button {
     position: absolute;
     bottom: 30px;
@@ -110,60 +146,10 @@
 /*HOVER EFFEKT PÅ + KNAPPEN*/
 .feature-card button:hover { /*EN PSEUDOKLASSE, DER AKTIVERES, NÅR MUSEN HOLDES OVER ELEMENTET*/
     background-color: #B6FF5C;
-    color: white;
+    color: #005A52; 
 }
 
-/*PLACERING AF FEATURES-IKONER*/
-.features-icons {
-    display: flex;
-    justify-content: center;
-    margin-top: 80px;
-}
 
-.features-icons img {
-    width: 650px;
-    height: auto;
-    max-width: 100%;
-}
-
-/*STYLING AF UDDYBENDE BOKS*/
-.feature-dialog {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    max-width: none;
-    max-height: none;
-    border: none;
-    background-color: white;
-}
-
-/*PLACERING OG STØRRELSE AF FEATUREBESKRIVELSE*/
-.feature-dialog img#dialog-image {
-    width: 75%; /*BILLEDET FYLDER 75% AF DIALOGENS BREDDE*/
-    height: auto; /*BEVARER BILLEDETS ORIGINALE PROPORTIONER*/
-    display: block;
-    margin: 0 auto; /*CENTRERER BILLEDET VANDRET*/
-}
-
-/*STYLING AF TILBAGEKNAPPEN*/
-#close-feature-dialog {
-    background-color: transparent;
-    border: none;
-    color: #005A52;
-    font-family: inherit;
-    font-size: 16px;
-    cursor: pointer;
-    margin-left: 5%;
-    margin-top: 40px;
-}
-
-/*HOVER EFFEKT PÅ TILBAGEKNAPPEN*/
-#close-feature-dialog:hover {
-     color: #B6FF5C;
-     text-decoration: underline;
-}
 
 
 
