@@ -1,14 +1,14 @@
 
 /*FOOTERENS GRUNDSTUKTUR*/
 .footer {
-    background-color: #121212;
+    background-color: #102E29;
     color:#ffffff;
     width: 100%;
     min-height: 400px;
     padding: 14px 0;
-    font-family: inherit;
 }
 
+/*PLACERING OG STØRRELSE AF LOGO*/
 .footer-logo {
     height: auto;
     width: 160px;
@@ -29,17 +29,10 @@
 .footer h2 {
     font-size: 24px;
     font-weight: 700;
-    color: white;
     margin-bottom: 4px;
 }
 
-/*TEKST I FOOTEREN*/
-.footer p {
-    font-size: 16px;
-    font-weight: 400;
-}
-
-/*HOVER-EFFEKT PÅ BRØDTEKST*/
+/*HOVER-EFFEKT PÅ BRØDTEKST OG GRUPPERING AF SELECTORS*/
 .footer-about p:hover,
 .footer-business p:hover,
 .footer-contact-details p:hover {
@@ -61,21 +54,20 @@
 .footer-socials img {
     width: 48px;
     height: 48px;
-    object-fit: contain;
+    object-fit: contain; /*BEVARER IKONERNES PROPORTIONER*/
     cursor: pointer;
 }
 
 /*VANDRET SKILLELINJE*/
 .footer hr {
-    border: none;
-    border-top: 1px solid #ffffff;
+    border: none; /*FJERNER BROWSERENS STANDARDKANT*/
+    border-top: 1px solid #ffffff;  /*TILFØJER EN VANDRET LINJE*/
     width: 100%;
 }
 
 /*COPYRIGHT*/
 .footer .footer-copyright {
     font-size: 10px;
-    font-weight: 400;
     padding: 16px 5% 0;
 }
 

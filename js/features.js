@@ -1,6 +1,5 @@
 "use strict";
 
-
 //HENTER HTML-ELEMENTER FRA DOM
 const featureCards = document.querySelectorAll(".feature-card") 
 

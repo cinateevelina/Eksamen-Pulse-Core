@@ -11,31 +11,29 @@
 .app-header {
     text-align: left;
     margin-left: 5%; /* SKABER EN UDVNEDIG AFSTAND FRA VENSTRE SIDE PÅ 5% */
+    color: #005A52;
 }
 
 /*STYLING AF OVERSKRIFT*/
 .app-header h2 {
     font-size: 48px;
     font-weight: 700;
-    color: #005A52;
     margin-bottom: 16px;
 }
 
 /*STYLING AF TEKSTEN*/
 .app-header p {
     font-size: 26px;
-    font-weight: 400;
-    color: #005A52;
 }
 
 /*PLACERING AF ELEMENTERNE*/
 .app-connection {
     display: flex;
     justify-content: center;
-    align-items: flex-end;
+    align-items: flex-end; /*JUSTERER ELEMENTERNE LANGS CONTAINERENS BUND*/
     width: 90%;
     gap: 16px;
-    margin: -100px auto 0;
+    margin: -100px auto 0; /*NEGATIV MARGIN TRÆKKER CONTAINEREN OPAD*/
 }
 
 /*PLACERING AF ARMBÅND*/
@@ -49,10 +47,10 @@
     height: 527px;
 }
 
-/*PLACERING AF BLUETOOTH*/
+/*PLACERING AF BLUETOOTH OG LINJE*/
 .bluetooth-connection {
     display: flex;
-    flex-direction: column;
+    flex-direction: column; /*PLACERER IKONET OVER FORBINDELSESLINJEN*/
     align-items: center;
     gap: 16px;
     margin-bottom: 49px;
@@ -67,7 +65,7 @@
 /*STYLING AF CONNECTION LINJE*/
 .connection-line {
     width: 100%;
-    max-width: 849px;
+    max-width: 849px; /*BEGRÆNSER LINJENS MAKSIMALE BREDDE*/
 }
 
 /*PLACERING AF DE 3 BOKSE*/
@@ -87,11 +85,12 @@
     background-color: #20574F;
     border-radius: 24px;
     padding: 12px;
+    color: white;
 }
 
 /*STYLING AF NUMRENE*/
 .app-number {
-    display: block;
+    display: block; /*GØR NUMMERET TIL ET BLOKELEMENT*/
     font-size: 36px;
     font-weight: 700;
     color: #B6FF5C;
@@ -102,16 +101,9 @@
 .app-card h3 {
     font-size: 20px;
     font-weight: 700;
-    color: white;
     margin-bottom: 16px;
 }
 
-/*TEKSTEN*/
-.app-card p {
-    font-size: 16px;
-    font-weight: 400;
-    color: white;
-}
 
 
 

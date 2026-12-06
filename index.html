@@ -7,555 +7,567 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PULSE Core</title>
 
-<!--GOOGLE FONTS-->
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!--GOOGLE FONTS-->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
 
-<!--CSS-->
-<link rel="stylesheet" href="css/global.css">
-<link rel="stylesheet" href="css/header.css">
-<link rel="stylesheet" href="css/hero.css">
-<link rel="stylesheet" href="css/features.css">
-<link rel="stylesheet" href="css/specifications.css">
-<link rel="stylesheet" href="css/product.css">
-<link rel="stylesheet" href="css/app.css">
-<link rel="stylesheet" href="css/faq.css">
-<link rel="stylesheet" href="css/reviews.css">
-<link rel="stylesheet" href="css/cart.css">
-<link rel="stylesheet" href="css/footer.css">
+    <!--CSS-->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/features.css">
+    <link rel="stylesheet" href="css/specifications.css">
+    <link rel="stylesheet" href="css/product.css">
+    <link rel="stylesheet" href="css/app.css">
+    <link rel="stylesheet" href="css/faq.css">
+    <link rel="stylesheet" href="css/reviews.css">
+    <link rel="stylesheet" href="css/footer.css">
 </head>
 
 
-<body> 
+<body>
 
     <!--HEADER-->
-    <header class="header" id="header">
+    <header class="header">
         <nav class="navbar">
 
-    <!-- LOGO -->
-    <a href="#hero" class="logo">
-        <img src="img/header/logo-og-tekst.svg" alt="Pulse logo">
-    </a> <!--a ANVENDES NÅR BRUGEREN SKAL NAVIGERE TIL EN ANDEN SIDE ELLER SEKTION-->
+            <!-- LOGO -->
+            <a href="#hero" class="logo">
+                <img src="img/header/logo-og-tekst.svg" alt="Pulse logo">
+            </a> <!--a ANVENDES NÅR BRUGEREN SKAL NAVIGERE TIL EN ANDEN SIDE ELLER SEKTION-->
 
-    <!--NAVIGATIONS LINKS-->
-    <div class="nav-links">
-        <a href="#features">Features</a>
-        <a href="#product" class="shop-button">Shop</a>
-    
-    <!--INDKØBSKURV-->
-    <button class="cart-button" id="cart-button" aria-label="Open shopping cart">
-    <img src="img/header/carton-icon.svg" alt="">
+            <!--NAVIGATIONS LINKS-->
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#product" class="shop-button">Shop</a>
 
-        </button>
-    </div>
-</nav>
+                <!--INDKØBSKURV-->
+                <button class="cart-button" type="button">
+                    <img src="img/header/carton-icon.svg" alt="Shopping cart">
 
-</header>
+                </button>
+            </div>
+        </nav>
+    </header>
 
 
-<main>
+    <main>
+        <!--HERO SECTION-->
+        <section class="hero-section" id="hero">
 
-<!--HERO SECTION-->
-    <section class="hero-section" id="hero">
+            <!--BAGGRUNDSVIDEO-->
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="video/pulse-hero-video.mp4" type="video/mp4">
+            </video>
 
-    <!--BAGGRUNDSVIDEO-->
-    <video class="hero-video" autoplay muted loop playsinline>
-        <source src="video/pulse-hero-video.mp4" type="video/mp4"> 
-    </video>
+            <!--TEKST OG KNAP-->
+            <div class="hero-content">
+                <h1>WATCH YOURSELF <br> <span class="hero-highlight">LEVEL UP.</span></h1>
+                <!--SPAN TIL AT KUNNE STYLE LEVEL UP SEPARAT-->
 
-    <!--TEKST OG KNAP-->
-    <div class="hero-content">
-        <h1>WATCH YOURSELF <br> <span class="hero-highlight">LEVEL UP.</span></h1> <!--SPAN TIL AT KUNNE STYLE LEVEL UP SEPARAT-->
+                <p>Take control of your training with PULSE Core.</p>
 
-        <p>Take control of your training with PULSE Core.</p>
+                <a href="#features"> EXPLORE PULSE CORE → </a>
 
-        <a href="#features" class="hero-button">
-             EXPLORE PULSE CORE →
-        </a>
-    </div>
-
-    <!--PRODUKTBILLEDE-->
-    <img class="hero-bracelets" src="img/hero/bracelets.svg" alt="PULSE Core bracelets in 3 different colors">
-
-</section>
-
-
-<!--FEATURES SEKTION-->
-    <section class="features-section" id="features">
-    
-    <!--OVERSKRIFT OG TEKST-->
-    <div class="features-header">
-        <h2>EXPLORE THE FEATURES</h2>
-        <p>Built to move with you.</p>
-    </div>
-
-    <!--FEATUREKORT-->
-    <div class="features-carousel">
-
-    <!--KORT 1-->
-    <article class="feature-card">
-
-        <!--FORSIDEN AF KORTET-->
-        <div class="feature-front" hidden>
-        <img src="img/features/activity-card.svg" alt="People running">
-
-            <h3>ACTIVITY TRACKING</h3>
-            <p>Track every move. See your progress.</p>
-
-        <button class="feature-open" type="button">+</button>
-    </div>
-
-        <!--BAGSIDEN AF KORTET-->
-        <div class="feature-back">
-            <img src="img/features/activity-icon.svg" alt="">
-
-            <h3>ACTIVITY TRACKING</h3>
-            <p>Track every move. See your progress.</p>
-
-            <p>PULSE Core automatically tracks activities like running, cycling, walking and strength training, measuring calories, distance and workout intensity.</p>
-
-            <p>Follow your daily activity, set personal goals and monitor your progress to stay motivated.</p>
-
-            <button class="feature-close" type="button">-</button>
-        </div>
-    </article>
-
-    <!--KORT 2-->
-    <article class="feature-card">
-
-        <!--FORSIDEN AF KORTET-->
-        <div class="feature-front" hidden>
-        <img src="img/features/heart-rate-card.svg" alt="A person cycling">
-
-        <h3>HEART RATE</h3>
-        <p>Train smarter. Know your limits.</p>
-
-        <button class="feature-open" type="button">+</button>
-    </div>
-
-        <!--BAGSIDEN AF KORTET-->
-        <div class="feature-back">
-            <img src="img/features/heart-rate-icon.svg" alt="">
-
-        <h3>HEART RATE</h3>
-        <p>Train smarter. Know your limits.</p>
-
-        <p>Stay connected to your body with PULSE Core. Monitor your heart rate throughout the day and during workouts.</p>
-
-        <p>Understand your training intensity, discover patterns and make every workout count.</p>
-
-        <button class="feature-close" type="button">-</button>
-    </div>
-</article>
-        
-
-    <!--KORT 3-->
-    <article class="feature-card">
-
-        <!--FORSIDEN AF KORTET-->
-        <div class="feature-front" hidden>
-        <img src="img/features/recovery-card.svg" alt="A person lying down">
-
-        <h3>RECOVERY</h3>
-        <p>Recover better. Perform stronger.</p>
-
-        <button class="feature-open" type="button">+</button>
-    </div>
-
-        <!--BAGSIDEN AF KORTET-->
-        <div class="feature-back">
-            <img src="img/features/recovery-icon.svg" alt="">
-
-        <h3>RECOVERY</h3>
-        <p>Recover better. Perform stronger.</p>
-
-        <p>Give your body the rest it deserves with PULSE Core. Keep track of your sleep and recovery to better understand when your body needs a break.</p>
-
-        <p>Discover your recovery patterns, find a healthy balance between activity and rest, and feel ready for your next challenge.</p>
-
-        <button class="feature-close" type="button">-</button>
-    </div>
-</article>
-
-    <!--KORT 4-->
-    <article class="feature-card">
-
-        <!--FORSIDEN AF KORTET-->
-        <div class="feature-front" hidden>
-        <img src="img/features/water-resistant-card.svg" alt="A person swimming">
-
-        <h3>WATER RESISTANT</h3>
-        <p>Ready for every challenge.</p>
-
-        <button class="feature-open" type="button">+</button>
-    </div>
-       
-        <!--BAGSIDEN AF KORTET-->
-         <div class="feature-back">
-            <img src="img/features/water-resistant-icon.svg" alt="">
-
-        <h3>WATER RESISTANT</h3>
-        <p>Ready for every challenge.</p>
-
-        <p>With 5 ATM water resistance, PULSE Core is designed to handle rain, showers and swimming.</p>
-
-        <p>Stay focused on what matters without worrying about splashes, sweat or unexpected weather.</p>
-
-        <button class="feature-close" type="button">-</button>
-        </div>
-
-        </article>
-
-    </div>
-
-</section>
-
-
-<!--PRODUKT OG SPECIFIKATIONER - SEKTION 3-->
-   <section class="specifications-section" id="specifications">
-
-    <!--OVERSKRIFT OG TEKST-->
-    <div class="specifications-header">
-        <h2>MORE THAN JUST TRACKING</h2>
-        <p>Power, precision and comfort in every detail.</p>
-    </div>
-
-    <!--PRODUKT OG SPECIFIKATIONER-->
-    <div class="specifications-content">
-
-        <img class="spec-battery" src="img/specifications/battery.svg" alt="Up to 10 days of battery life">
-
-        <img class="spec-compatibility" src="img/specifications/ios-android.svg" alt="Compatible with iOS and Android">
-
-        <img class="spec-design" src="img/specifications/slim-design.svg" alt="Interchangeable silicone straps">
-
-        <img class="spec-bluetooth" src="img/specifications/bluetooth.svg" alt="Bluetooth 5.3 connectivity">
-
-        <img class="spec-straps" src="img/specifications/straps.svg" alt="Interchangeable silicone straps">
-
-        <img class="spec-charging" src="img/specifications/charging.svg" alt="Magnetic USB-C charging">
-
-        <img class="spec-bracelets" src="img/specifications/bracelets.svg" alt="PULSE Core in three different colors">
-
-    </div>
-
-</section>
-
-
-<!--SEKTION 4 - FIND YOUR FIT-->
-    <section class="bracelet-section" id="product">
-
-    <!--OVERSKRIFT OG TEKST-->
-    <div class="product-header">
-        <h2>FIND YOUR FIT</h2>
-        <p>One band. Three colors. Your style.</p>
-    </div>
-
-    <!--PRODUKTBILLEDE-->
-    <img id="product-image" src="img/product/forest-green.svg" alt="PULSE Core in forest green"> <!--DEN DER VISES SOM START PRODUKTET-->
-
-    <!--DE 3 FARVEVARIANTER-->
-    <div class="color-options">
-
-    <!--GRAPHITE BLACK-->
-    <button class="color-option" data-color="graphite black" aria-pressed="false"> <!--DATA COLOR - GEMMER INFORMATION OM DEN ENKELTE FARVEVARIANT--> <!--ARIA PRESSED - FORTÆLLER SKÆRMLÆSEREN OM KNAPPEN ER VALGT-->
-        <span class="color-circle black"></span>
-        Graphite black
-</button>
-
-    <!--FOREST GREEN-->
-    <button class="color-option selected" data-color="forest green" aria-pressed="true"> 
-        <span class="color-circle green"></span>
-        Forest green
-</button>
-
-    <!--TITANIUM GREY-->
-    <button class="color-option" data-color="titanium grey" aria-pressed="false"> 
-        <span class="color-circle grey"></span>
-        Titanium grey
-</button>
-
-    </div>
-
-    <!--PRIS OG KØBSKNAP-->
-    <div class="product-purchase">
-        <p class="product-price">1.299 DKK</p>
-        <button id="shop-now-button">Shop now</button>
-    </div>
-
-</section>
-
-
-<!--SEKTION 5 - MEET THE PULSE APP-->
-<section class="app-section" id="app">
-
-    <!--OVERSKRIFT-->
-    <div class="app-header">
-    <h2>MEET THE PULSE APP</h2>
-    <p>Stay motivated. Track your progress. Reach your goals.</p>
-    </div>
-
-    <!--FORBINDELSER-->
-    <div class="app-connection">
-
-    <img class="app-bracelet" src="img/app/bracelet.svg" alt="PULSE Core bracelet">
-
-    <div class="bluetooth-connection">
-        <img class="bluetooth-icon" src="img/app/bluetooth.svg" alt="Bluetooth">
-        <img class="connection-line" src="img/app/connection.svg" alt="">
-    </div>
-
-        <img class="app-phone" src="img/app/phone.svg" alt="PULSE App phone">
-</div>
-
-    <!--DE 3 INFORMATIONSKORT-->
-    <div class="app-cards">
-
-    <!--DET FØRSTE KORT-->
-    <article class="app-card"> <!--ARTICLE PRÆSENTERER HVERT SELVSTÆNDIGT INFORMATIONSKORT-->
-        <span class="app-number">01</span>
-        <h3>TRACK</h3>
-        <p>PULSE Core tracks your activity, health and recovery throughout the day. </p>
-    </article>
-
-    <!--DET ANDET KORT-->
-    <article class="app-card">
-        <span class="app-number">02</span> <!--SPAN GØR DET MULIGT AT STYLE NUMMERET SEPARAT-->
-        <h3>SYNC</h3>
-        <p>Your data syncs with the PULSE App via Bluetooth.</p>
-    </article>
-
-    <!--DET TREDJE KORT-->
-    <article class="app-card">
-        <span class="app-number">03</span>
-        <h3>EXPLORE</h3>
-        <p>View your progress, set daily goals, earn badges and take on challenges.</p>
-    </article>
-
-    </div>
-
-</section>
-
-
-<!--SEKTION 6 - FREQUENTLY ASKED QUESTIONS-->
-<section class="faq-section" id="faq">
-
-    <!--OVERSKRIFT-->
-    <div class="faq-header">
-        <h2>FREQUENTLY ASKED QUESTIONS</h2>
-        <p>Everything you need to know about PULSE Core.</p>
-    </div>
-
-    <!--SPØRGSMÅL OG SVAR-->
-    <div class="faq-list">
-
-        <!--SPØRGSMÅL 1-->
-        <div class="faq-item">
-
-            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-1"> 
-                How long does the battery last?
-                
-                <span class="faq-icon" aria-hidden="true">+</span> 
-            </button>
-
-            <div class="faq-answer" id="faq-answer-1" hidden>
-                <p>PULSE Core offers up to 10 days of battery life and comes with a magnetic USB-C charging dock.</p>
             </div>
 
-        </div>
+            <!--PRODUKTBILLEDE-->
+            <img class="hero-bracelets" src="img/hero/bracelets.svg" alt="PULSE Core bracelets in 3 different colors">
+
+        </section>
 
 
-        <!--SPØRGSMÅL 2-->
-        <div class="faq-item">
+        <!--FEATURES SEKTION-->
+        <section class="features-section" id="features">
 
-            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2"> 
-                Is PULSE Core water-resistant?
-                
-                <span class="faq-icon" aria-hidden="true">+</span> 
-            </button>
-
-            <div class="faq-answer" id="faq-answer-2" hidden>
-                <p>PULSE Core is water-resistant up to 5 ATM, making it suitable for rain, showers and swimming.</p>
+            <!--OVERSKRIFT OG TEKST-->
+            <div class="features-header">
+                <h2>EXPLORE THE FEATURES</h2>
+                <p>Built to move with you.</p>
             </div>
 
-        </div>
+            <!--FEATUREKORT-->
+            <div class="features-carousel">
+
+                <!--KORT 1-->
+                <article class="feature-card">
+
+                    <!--FORSIDEN AF KORTET-->
+                    <div class="feature-front">
+                        <img src="img/features/activity-card.svg" alt="People running">
+
+                        <h3>ACTIVITY TRACKING</h3>
+                        <p>Track every move. See your progress.</p>
+
+                        <button class="feature-open" type="button">+</button>
+                    </div>
+
+                    <!--BAGSIDEN AF KORTET-->
+                    <div class="feature-back" hidden>
+                        <img src="img/features/activity-icon.svg" alt="">
+
+                        <h3>ACTIVITY TRACKING</h3>
+                        <p>Track every move. See your progress.</p>
+
+                        <p>PULSE Core automatically tracks activities like running, cycling, walking and strength
+                            training, measuring calories, distance and workout intensity.</p>
+
+                        <p>Follow your daily activity, set personal goals and monitor your progress to stay motivated.
+                        </p>
+
+                        <button class="feature-close" type="button">-</button>
+                    </div>
+                </article>
+
+                <!--KORT 2-->
+                <article class="feature-card">
+
+                    <!--FORSIDEN AF KORTET-->
+                    <div class="feature-front">
+                        <img src="img/features/heart-rate-card.svg" alt="A person cycling">
+
+                        <h3>HEART RATE</h3>
+                        <p>Train smarter. Know your limits.</p>
+
+                        <button class="feature-open" type="button">+</button>
+                    </div>
+
+                    <!--BAGSIDEN AF KORTET-->
+                    <div class="feature-back" hidden>
+                        <img src="img/features/heart-rate-icon.svg" alt="">
+
+                        <h3>HEART RATE</h3>
+                        <p>Train smarter. Know your limits.</p>
+
+                        <p>Stay connected to your body with PULSE Core. Monitor your heart rate throughout the day and
+                            during workouts.</p>
+
+                        <p>Understand your training intensity, discover patterns and make every workout count.</p>
+
+                        <button class="feature-close" type="button">-</button>
+                    </div>
+                </article>
 
 
-        <!--SPØRGSMÅL 3-->
-        <div class="faq-item">
+                <!--KORT 3-->
+                <article class="feature-card">
 
-            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3"> 
-                Is PULSE Core compatible with my phone?
-                
-                <span class="faq-icon" aria-hidden="true">+</span> 
-            </button>
+                    <!--FORSIDEN AF KORTET-->
+                    <div class="feature-front">
+                        <img src="img/features/recovery-card.svg" alt="A person lying down">
 
-            <div class="faq-answer" id="faq-answer-3" hidden>
-                <p>Yes! PULSE Core connects to the PULSE App on iOS and Android devices via Bluetooth 5.3.</p>
+                        <h3>RECOVERY</h3>
+                        <p>Recover better. Perform stronger.</p>
+
+                        <button class="feature-open" type="button">+</button>
+                    </div>
+
+                    <!--BAGSIDEN AF KORTET-->
+                    <div class="feature-back" hidden>
+                        <img src="img/features/recovery-icon.svg" alt="">
+
+                        <h3>RECOVERY</h3>
+                        <p>Recover better. Perform stronger.</p>
+
+                        <p>Give your body the rest it deserves with PULSE Core. Keep track of your sleep and recovery to
+                            better understand when your body needs a break.</p>
+
+                        <p>Discover your recovery patterns, find a healthy balance between activity and rest, and feel
+                            ready for your next challenge.</p>
+
+                        <button class="feature-close" type="button">-</button>
+                    </div>
+                </article>
+
+                <!--KORT 4-->
+                <article class="feature-card">
+
+                    <!--FORSIDEN AF KORTET-->
+                    <div class="feature-front">
+                        <img src="img/features/water-resistant-card.svg" alt="A person swimming">
+
+                        <h3>WATER RESISTANT</h3>
+                        <p>Ready for every challenge.</p>
+
+                        <button class="feature-open" type="button">+</button>
+                    </div>
+
+                    <!--BAGSIDEN AF KORTET-->
+                    <div class="feature-back" hidden>
+                        <img src="img/features/water-resistant-icon.svg" alt="">
+
+                        <h3>WATER RESISTANT</h3>
+                        <p>Ready for every challenge.</p>
+
+                        <p>With 5 ATM water resistance, PULSE Core is designed to handle rain, showers and swimming.</p>
+
+                        <p>Stay focused on what matters without worrying about splashes, sweat or unexpected weather.
+                        </p>
+
+                        <button class="feature-close" type="button">-</button>
+                    </div>
+
+                </article>
+
             </div>
 
-        </div>
+        </section>
 
 
-        <!--SPØRGSMÅL 4-->
-        <div class="faq-item">
+        <!--PRODUKT OG SPECIFIKATIONER - SEKTION 3-->
+        <section class="specifications-section" id="specifications">
 
-            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-4"> 
-                Can I change the wristband?
-                
-                <span class="faq-icon" aria-hidden="true">+</span> 
-            </button>
-
-            <div class="faq-answer" id="faq-answer-4" hidden>
-                <p>Yes! PULSE Core features interchangeable silicone straps and is available in three colors: Graphite Black, Titanium Grey and Forest Green.</p>
+            <!--OVERSKRIFT OG TEKST-->
+            <div class="specifications-header">
+                <h2>MORE THAN JUST TRACKING</h2>
+                <p>Power, precision and comfort in every detail.</p>
             </div>
 
-        </div>
+            <!--PRODUKT OG SPECIFIKATIONER-->
+            <div class="specifications-content">
 
+                <img class="spec-battery" src="img/specifications/battery.svg" alt="Up to 10 days of battery life">
 
-        <!--SPØRGSMÅL 5-->
-        <div class="faq-item">
+                <img class="spec-compatibility" src="img/specifications/ios-android.svg"
+                    alt="Compatible with iOS and Android">
 
-            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-5"> 
-                What activities can PULSE Core track?
-                
-                <span class="faq-icon" aria-hidden="true">+</span> 
-            </button>
+                <img class="spec-design" src="img/specifications/slim-design.svg" alt="Interchangeable silicone straps">
 
-            <div class="faq-answer" id="faq-answer-5" hidden>
-                <p>PULSE Core automatically tracks running, cycling, walking and strength training, including distance, calories and workout intensity.</p>
-            </div>
- 
-        </div>
+                <img class="spec-bluetooth" src="img/specifications/bluetooth.svg" alt="Bluetooth 5.3 connectivity">
 
+                <img class="spec-straps" src="img/specifications/straps.svg" alt="Interchangeable silicone straps">
 
-        <!--SPØRGSMÅL 6-->
-        <div class="faq-item">
+                <img class="spec-charging" src="img/specifications/charging.svg" alt="Magnetic USB-C charging">
 
-            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-6"> 
-                Does PULSE Core track my sleep?
-                
-                <span class="faq-icon" aria-hidden="true">+</span> 
-            </button>
+                <img class="spec-bracelets" src="img/specifications/bracelets.svg"
+                    alt="PULSE Core in three different colors">
 
-            <div class="faq-answer" id="faq-answer-6" hidden>
-                <p>Yes! PULSE Core tracks your sleep quality, resting heart rate and recovery to help you plan your next workout.</p>
             </div>
 
+        </section>
+
+
+        <!--SEKTION 4 - FIND YOUR FIT-->
+        <section class="bracelet-section" id="product">
+
+            <!--OVERSKRIFT OG TEKST-->
+            <div class="product-header">
+                <h2>FIND YOUR FIT</h2>
+                <p>One band. Three colors. Your style.</p>
+            </div>
+
+            <!--PRODUKTBILLEDE-->
+            <img id="product-image" src="img/product/forest-green.svg" alt="PULSE Core in forest green">
+            <!--DEN DER VISES SOM START PRODUKTET-->
+
+            <!--DE 3 FARVEVARIANTER-->
+            <div class="color-options">
+
+                <!--GRAPHITE BLACK-->
+                <button class="color-option" data-color="graphite black">
+                    <!--DATA COLOR - GEMMER INFORMATION OM DEN ENKELTE FARVEVARIANT-->
+                    <span class="color-circle black"></span>
+                    Graphite black
+                </button>
+
+                <!--FOREST GREEN-->
+                <button class="color-option selected" data-color="forest green">
+                    <span class="color-circle green"></span>
+                    Forest green
+                </button>
+
+                <!--TITANIUM GREY-->
+                <button class="color-option" data-color="titanium grey">
+                    <span class="color-circle grey"></span>
+                    Titanium grey
+                </button>
+
+            </div>
+
+            <!--PRIS OG KØBSKNAP-->
+            <div class="product-purchase">
+                <p class="product-price">1.299 DKK</p>
+                <button id="shop-now-button">Shop now</button>
+            </div>
+
+        </section>
+
+
+        <!--SEKTION 5 - MEET THE PULSE APP-->
+        <section class="app-section" id="app">
+
+            <!--OVERSKRIFT-->
+            <div class="app-header">
+                <h2>MEET THE PULSE APP</h2>
+                <p>Stay motivated. Track your progress. Reach your goals.</p>
+            </div>
+
+            <!--FORBINDELSER-->
+            <div class="app-connection">
+
+                <img class="app-bracelet" src="img/app/bracelet.svg" alt="PULSE Core bracelet">
+
+                <div class="bluetooth-connection">
+                    <img class="bluetooth-icon" src="img/app/bluetooth.svg" alt="Bluetooth">
+                    <img class="connection-line" src="img/app/connection.svg" alt="">
+                </div>
+
+                <img class="app-phone" src="img/app/phone.svg" alt="PULSE App phone">
+            </div>
+
+            <!--DE 3 INFORMATIONSKORT-->
+            <div class="app-cards">
+
+                <!--DET FØRSTE KORT-->
+                <article class="app-card"> <!--ARTICLE PRÆSENTERER HVERT SELVSTÆNDIGT INFORMATIONSKORT-->
+                    <span class="app-number">01</span>
+                    <h3>TRACK</h3>
+                    <p>PULSE Core tracks your activity, health and recovery throughout the day. </p>
+                </article>
+
+                <!--DET ANDET KORT-->
+                <article class="app-card">
+                    <span class="app-number">02</span> <!--SPAN GØR DET MULIGT AT STYLE NUMMERET SEPARAT-->
+                    <h3>SYNC</h3>
+                    <p>Your data syncs with the PULSE App via Bluetooth.</p>
+                </article>
+
+                <!--DET TREDJE KORT-->
+                <article class="app-card">
+                    <span class="app-number">03</span>
+                    <h3>EXPLORE</h3>
+                    <p>View your progress, set daily goals, earn badges and take on challenges.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!--SEKTION 6 - FREQUENTLY ASKED QUESTIONS-->
+        <section class="faq-section" id="faq">
+
+            <!--OVERSKRIFT-->
+            <div class="faq-header">
+                <h2>FREQUENTLY ASKED QUESTIONS</h2>
+                <p>Everything you need to know about PULSE Core.</p>
+            </div>
+
+            <!--SPØRGSMÅL OG SVAR-->
+            <div class="faq-list">
+
+                <!--SPØRGSMÅL 1-->
+                <div class="faq-item">
+
+                    <button class="faq-question" type="button">
+                        How long does the battery last?
+
+                        <span class="faq-icon">+</span>
+                    </button>
+
+                    <div class="faq-answer" hidden>
+                        <p>PULSE Core offers up to 10 days of battery life and comes with a magnetic USB-C charging
+                            dock.</p>
+                    </div>
+
+                </div>
+
+
+                <!--SPØRGSMÅL 2-->
+                <div class="faq-item">
+
+                    <button class="faq-question" type="button">
+                        Is PULSE Core water-resistant?
+
+                        <span class="faq-icon">+</span>
+                    </button>
+
+                    <div class="faq-answer" hidden>
+                        <p>PULSE Core is water-resistant up to 5 ATM, making it suitable for rain, showers and swimming.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!--SPØRGSMÅL 3-->
+                <div class="faq-item">
+
+                    <button class="faq-question" type="button">
+                        Is PULSE Core compatible with my phone?
+
+                        <span class="faq-icon">+</span>
+                    </button>
+
+                    <div class="faq-answer" hidden>
+                        <p>Yes! PULSE Core connects to the PULSE App on iOS and Android devices via Bluetooth 5.3.</p>
+                    </div>
+
+                </div>
+
+
+                <!--SPØRGSMÅL 4-->
+                <div class="faq-item">
+
+                    <button class="faq-question" type="button">
+                        Can I change the wristband?
+
+                        <span class="faq-icon">+</span>
+                    </button>
+
+                    <div class="faq-answer" hidden>
+                        <p>Yes! PULSE Core features interchangeable silicone straps and is available in three colors:
+                            Graphite Black, Titanium Grey and Forest Green.</p>
+                    </div>
+
+                </div>
+
+
+                <!--SPØRGSMÅL 5-->
+                <div class="faq-item">
+
+                    <button class="faq-question" type="button">
+                        What activities can PULSE Core track?
+
+                        <span class="faq-icon">+</span>
+                    </button>
+
+                    <div class="faq-answer" hidden>
+                        <p>PULSE Core automatically tracks running, cycling, walking and strength training, including
+                            distance, calories and workout intensity.</p>
+                    </div>
+
+                </div>
+
+
+                <!--SPØRGSMÅL 6-->
+                <div class="faq-item">
+
+                    <button class="faq-question" type="button">
+                        Does PULSE Core track my sleep?
+
+                        <span class="faq-icon">+</span>
+                    </button>
+
+                    <div class="faq-answer" hidden>
+                        <p>Yes! PULSE Core tracks your sleep quality, resting heart rate and recovery to help you plan
+                            your next workout.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!--SEKTION 7 REVIEWS-->
+        <section class="reviews-section" id="reviews">
+
+            <!--OVERSKRIFT OG TEKST-->
+            <div class="reviews-header">
+                <h2>WHAT OUR USERS SAY</h2>
+                <p>Discover what makes PULSE Core part of everyday life.</p>
+            </div>
+
+            <!--REVIEW KORTENE-->
+            <div class="reviews-carousel">
+
+                <!--1. ANMELDELSE-->
+                <img class="review-card" src="img/reviews/review-01.svg" alt="Example review 1">
+
+                <!--2. ANMELDELSE-->
+                <img class="review-card" src="img/reviews/review-02.svg" alt="Example review 2">
+
+                <!--3. ANMELDELSE-->
+                <img class="review-card" src="img/reviews/review-03.svg" alt="Example review 3">
+
+                <!--4. ANMELDELSE-->
+                <img class="review-card" src="img/reviews/review-04.svg" alt="Example review 4">
+
+                <!--5. ANMELDELSE-->
+                <img class="review-card" src="img/reviews/review-05.svg" alt="Example review 5">
+
+                <!--6. ANMELDELSE-->
+                <img class="review-card" src="img/reviews/review-06.svg" alt="Example review 6">
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!--FOOTER-->
+    <footer class="footer">
+
+        <!--LOGO-->
+        <img src="img/footer/logo.u.tekst.png" alt="pulse-logo" class="footer-logo">
+
+        <!--DE 3 KOLONNER-->
+        <div class="footer-content">
+
+            <!--KONTAKTOPLYSNINGER-->
+            <div class="footer-contact">
+                <p>Pulse Athletics <br>
+                    Gadenavn 1234 <br>
+                    DK-8000 Aarhus
+                </p>
+
+                <div class="footer-contact-details">
+                    <p>+45 12 34 56 78</p>
+                    <p>pulseath@info.dk</p>
+                </div>
+            </div>
+
+            <!--ABOUT-->
+            <div class="footer-about">
+                <h2>ABOUT</h2>
+                <p>Vision</p>
+                <p>Investors</p>
+                <p>Open positions</p>
+                <p>Blog</p>
+                <p>Sustainability</p>
+
+            </div>
+
+            <!--BUSINESS-->
+            <div class="footer-business">
+                <h2>BUSINESS</h2>
+                <p>Pulse Core</p>
+                <p>Retailers</p>
+                <p>Developers</p>
+                <p>Brand ambassadors</p>
+
+            </div>
         </div>
 
-    </div>
+        <!--SOCIALE MEDIER-->
+        <div class="footer-socials">
+            <img src="img/footer/instagram-icon.png" alt="Instagram">
 
-</section>
+            <img src="img/footer/facebook-icon.png" alt="Facebook">
 
-
-<!--SEKTION 7 REVIEWS-->
-<section class="reviews-section" id="reviews">
-
-    <!--OVERSKRIFT OG TEKST-->
-    <div class="reviews-header">
-        <h2>WHAT OUR USERS SAY</h2>
-        <p>Discover what makes PULSE Core part of everyday life.</p>
-    </div>
-
-        <!--REVIEW KORTENE-->
-        <div class="reviews-carousel">
-
-            <!--1. ANMELDELSE-->
-            <img class="review-card" src="img/reviews/review-01.svg" alt="Example review 1">
-
-            <!--2. ANMELDELSE-->
-            <img class="review-card" src="img/reviews/review-02.svg" alt="Example review 2">
-
-            <!--3. ANMELDELSE-->
-            <img class="review-card" src="img/reviews/review-03.svg" alt="Example review 3">
-
-            <!--4. ANMELDELSE-->
-            <img class="review-card" src="img/reviews/review-04.svg" alt="Example review 4">
-
-            <!--5. ANMELDELSE-->
-            <img class="review-card" src="img/reviews/review-05.svg" alt="Example review 5">
-
-            <!--6. ANMELDELSE-->
-            <img class="review-card" src="img/reviews/review-06.svg" alt="Example review 6">
-
+            <img src="img/footer/youtube-icon.png" alt="YouTube">
         </div>
 
-    </section>
+        <!--VANDRET SKILLELINJE-->
+        <hr>
 
-</main>
+        <!--COPYRIGHT-->
+        <p class="footer-copyright">
+            © 2026 Pulse Athletics. All rights reserved.
+        </p>
 
-
-<!--FOOTER-->
-<footer class="footer">
-
-    <!--LOGO-->
-    <img src="img/footer/logo.u.tekst.png" alt="pulse-logo" class="footer-logo">
-
-    <!--DE 3 KOLONNER-->
-    <div class="footer-content">
-
-    <!--KONTAKTOPLYSNINGER-->
-    <div class="footer-contact">
-        <p>Pulse Athletics <br>
-            Gadenavn 1234 <br>
-            DK-8000 Aarhus
-    </p>
-
-    <div class="footer-contact-details">
-        <p>+45 12 34 56 78</p>
-        <p>pulseath@info.dk</p>
-        </div>
-    </div>
-
-    <!--ABOUT-->
-    <div class="footer-about">
-        <h2>ABOUT</h2>
-        <p>Vision</p>
-        <p>Investors</p>
-        <p>Open positions</p>
-        <p>Blog</p>
-        <p>Sustainability</p>
-
-    </div>
-
-    <!--BUSINESS-->
-    <div class="footer-business">
-        <h2>BUSINESS</h2>
-        <p>Pulse Core</p>
-        <p>Retailers</p>
-        <p>Developers</p>
-        <p>Brand ambassadors</p>
-
-    </div>
-</div>
-
-    <!--SOCIALE MEDIER-->
-    <div class="footer-socials">
-        <img class="instagram" src="img/footer/instragram-icon.png" alt="Instagram">
-
-        <img class="facebook" src="img/footer/facebook-icon.png" alt="Facebook">
-
-        <img class="youtube" src="img/footer/youtube-icon.png" alt="YouTube">
-
-    </div>
-
-    <!--VANDRET SKILLELINJE-->
-    <hr>
-
-    <!--COPYRIGHT-->
-    <p class="footer-copyright">
-        © 2026 Pulse Athletics. All rights reserved.
-    </p>
-
-</footer>
+    </footer>
 
 
-<!--JAVASCRIPT-->
-<script src="javascript/product.js"></script>
-<script src="javascript/faq.js"></script>
-<script src="javascript/features.js"></script>
+    <!--JAVASCRIPT-->
+    <script src="js/product.js"></script>
+    <script src="js/faq.js"></script>
+    <script src="js/features.js"></script>
 
 </body>
+
 </html>

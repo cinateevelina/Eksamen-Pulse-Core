@@ -7,8 +7,10 @@
     padding: 100px 0;
 
     display: flex;
-    flex-direction: column;
-    justify-content: center;
+    flex-direction: column; /*PLACERER ELEMENTERNE LODRET*/
+    justify-content: center; /*CENTRERER INDHOLDET LODRET I SEKTIONEN*/
+
+    color: #005A52;
 }
 
 /*OVERSKRIFT OG TEKST*/
@@ -20,7 +22,6 @@
 .reviews-header h2 {
     font-size: 48px;
     font-weight: 700;
-    color: #005A52;
     margin-bottom: 16px;
 }
 
@@ -28,14 +29,13 @@
 .reviews-header p {
     font-size: 26px;
     font-weight: 400;
-    color: #005A52;
 }
 
 /*ANMELDELSESKARRUSEL*/
 .reviews-carousel {
     display: flex;
     gap: 24px;
-    overflow-x: auto;
+    overflow-x: auto; /*MULIGGØR VANDRET SCROLLING*/
     margin: 56px auto 0; /*SKABER AFSTAND TIL OVERSKRIFTEN OG CENTRERER CONTAINEREN*/
     width: 1329px;
     max-width: 90%;

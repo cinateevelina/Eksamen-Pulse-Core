@@ -5,34 +5,38 @@
     width: 100%;
     min-height:1024px;
     padding: 100px 0;
+
+    /*BAGGRUNDSMØNSTER*/
+    background-image: url("../img/product/background.svg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 /*PLACERING AF OVERSKRIFT OG TEKST*/
 .product-header {
     text-align: center;
+    color: #005A52; 
 }
 
 /*STYLING AF OVERSKRIFT*/
 .product-header h2 {
     font-size: 48px;
     font-weight: 700;
-    color: #005A52;
     margin-bottom: 16px;
 }
 
 /*STYLING AF TEKSTEN*/
 .product-header p {
     font-size: 26px;
-    font-weight: 400;
-    color: #005A52;
 }
 
-/*PLACERING AF PRODUKTBILLEDE - DET GRØNNE ARMBÅND*/
+/*PLACERING AF PRODUKTBILLEDE*/
 #product-image {
     display: block;
     width: 280px;
     height: 400px;
-    object-fit: contain;
+    object-fit: contain; /*BEVARER BILLEDETS PROPORTIONER UDEN BESKÆRING*/
     margin: 48px auto 32px; /*48 AFSTAND TIL UNDEROVERSKRIFTEN*/ /*AUTO - CENTRERER BILLEDET I MIDTEN VANDRET*/ /*32 AFSTAND TIL FARVEVARIANTERNE*/
 }
 
@@ -62,7 +66,6 @@
 
 /*STYLING AF FARVECIRKLERNE*/
 .color-circle {
-    display: block;
     width: 46px;
     height: 46px;
     border-radius: 50%;
@@ -90,7 +93,7 @@
     outline-offset: 4px; /*SKABER AFSTAND*/
 }
 
-/*PLACERING AF PRIS OG SHOW NOW KNAP*/
+/*PLACERING AF PRIS OG SHOP NOW KNAP*/
 .product-purchase {
     display: flex;
     flex-direction: column; /*PLACERING UNDER HINANDEN*/
@@ -124,7 +127,7 @@
 #shop-now-button:hover {
     background-color: #005A52;
     color: white;
-    border: 1px solid #B6FF5C;
+    border: #B6FF5C;
 }
 
 

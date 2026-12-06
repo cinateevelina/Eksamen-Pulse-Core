@@ -1,9 +1,6 @@
 "use strict";
 
-
-
-
-//ARRAY MED DE 3 FORSKELLIGE FARVER
+//ARRAY MED OBJEKTER FOR DE 3 FARVEVARIANTER
 const productVariants = [ //VARIABLENS NAVN 
     {
         color: "graphite black",
@@ -24,38 +21,35 @@ const productVariants = [ //VARIABLENS NAVN
     },
 ];
 
-//HENTER HTML-ELEMENTER
+//HENTER HTML-ELEMENTER FRA DOM
 const productImage = document.querySelector("#product-image"); //HENTER DET ENE PRODUKTBILLEDE //PRODUCTIMAGE - VARIABEL
 const colorButtons = document.querySelectorAll(".color-option"); //HENTER ALLE 3 FARVEKNAPPER //COLORBUTTONS - VARIABEL
 
-//REGISTRERING AF KLIK
 //GENNEMGÅR ALLE 3 FARVEKNAPPER
 colorButtons.forEach(button => { //COLORBUTTONS - INDEHOLDER DE 3 FARVER //FOREACH - GENNEMGÅR HVER ENKEL FARVEKNAP
 
     //REGISTRERER KLIK PÅ EN FARVEKNAP 
     button.addEventListener("click", () => { //LYTTER EFTER EN BESTEMT BEGIVENHED 
 
-        //HENTER DEN VALGTE FARVE 
+        //HENTER DEN VALGTE FARVE FRA DATA-COLOR
         const selectedColor = button.dataset.color; //SELECTEDCOLOR - VARIABEL, DER GEMMER DEN VALGTE FARVE 
 
-        //FINDER DET BESTEMTE PRODUKT I ARRAYET 
+        //FINDER DET FØRSTE OBJEKT I ARRAYET, HVOR FARVEN MATCHER DEN VALGTE FARVE
         const variant = productVariants.find(item => item.color === selectedColor); //SELECTEDCOLOR - FARVENS NAVN
 
-        //SKIFTER BILLEDET TIL DEN VALGTE
+        //SKIFTER BILLEDET TIL DET VALGTE
         productImage.src = variant.image; //PRODUCTIMAGE - VARIABLEN DER REFERERER TIL PRODUKTBILLEDET I HTML
 
-        //OPDATERER ALT-TEKST
+        //OPDATERER ALT-ATTRIBUT
         productImage.alt = variant.alt;
         
-        //FJERNE DEN TIDLIGERE MARKERING
+        //FJERNER CLASSEN SELECTED FRA ALLE FARVEKNAPPER
         colorButtons.forEach(colorButton => {
             colorButton.classList.remove("selected");
-            colorButton.setAttribute("aria-pressed", "false"); //IKKE NØDVENDIGT 
         });
 
-        //TILFØJER MARKERING TIL DEN VALGTE FARVE
+        //TILFØJER CLASSEN SELECTED TIL DEN VALGTE FARVEKNAP
         button.classList.add("selected");
-        button.setAttribute("aria-pressed", "true");
 
     });
 });

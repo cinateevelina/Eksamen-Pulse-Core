@@ -5,6 +5,8 @@
     width: 100%;
     min-height:1024px;
     padding: 180px 0 100px;
+
+    color: #005A52;
 }
 
 /*PLACERING AF OVERSKRIFT OG TEKST*/
@@ -16,15 +18,12 @@
 .faq-header h2 {
     font-size: 48px;
     font-weight: 700;
-    color: #005A52;
     margin-bottom: 16px;
 }
 
 /*STYLING AF TEKSTEN*/
 .faq-header p {
     font-size: 26px;
-    font-weight: 400;
-    color: #005A52;
 }
 
 /*PLACERING AF FAQ-SPØRGSMÅLENE*/
@@ -64,7 +63,6 @@
 /*STYLING AF SVARENE*/
 .faq-answer {
     color: #374151;
-    font-size: 16px;
     font-weight: 500;
     line-height: 1.4; /*LINJEHØJDE PÅ 140%*/
     padding: 0 24px 20px; /*LUFT I SIDERNE OG BUNDEN*/
@@ -74,6 +72,5 @@
 .faq-icon {
     font-size: 40px;
     font-weight: 400;
-    color: #005A52;
     line-height: 1; /*UNDGÅR UNØDVENDIG LODRET PLADS*/
 }

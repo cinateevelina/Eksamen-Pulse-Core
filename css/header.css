@@ -6,7 +6,6 @@
     position: sticky; /*HEADEREN ER STICKY, SÅ DEN FØLGER MED NÅR MAN SCROLLER NED AF SIDEN*/
     top: 0; /*HEADEREN ER FASTGJORT TIL TOPPEN AF SKÆRMEN*/
     z-index: 99; /*LIGGER FORREST*/
-    border-bottom: none; /* FJERNER KANTEN UNDER HEADEREN */ 
 }
 
 /*PLACERING AF ELEMENTERNE I HEADEREN - FLEXBOX*/
@@ -15,7 +14,7 @@
     align-items: center;
     justify-content: space-between; /*FORDELER DEN LEDIGE PLADS MELLEM ELEMENTERNE*/
     height: 100%;
-    padding: 0 20px; /*INGEN AFSTAND I TOPPEN OG BUNDEN, MEN 20PX I HVER SIDE*/
+    padding: 0 5%; /*ENSARTET VANDRET AFSTAND PÅ TVÆRS AF SEKTIONERNE*/
 }
 
 /*LOGO*/
@@ -36,7 +35,6 @@
     width: 30px; /*STØRRELSE AF KURV-IKONET*/
     height: auto;
     display: block; /*FJERNER EKSTRA AFSTAND UNDER BILLEDET*/
-    border-radius: 0; /*FJERNER BORDER-RADIUS, SÅ KURVEN IKKE ER RUND*/
 }
 
 /*NAVIGATIONSLINKS OG PLACERING*/
@@ -66,9 +64,7 @@
     color: #005A52;
     padding: 10px 40px; /*AFSTAND INDEN I KNAPPEN*/
     border-radius: 20px; /*RUNDING AF KNAPPEN*/
-    text-decoration: none; /*FJERNER UNDERSTREGNINGEN PÅ LINKET*/
     border: 1px solid transparent; /*FJERNER BORDEREN, SÅ KNAPPEN IKKE HAR EN KANT*/
-    font-weight: 600;
 }
 
 /*HOVER PÅ SHOP-KNAP*/

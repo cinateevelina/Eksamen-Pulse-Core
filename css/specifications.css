@@ -10,22 +10,20 @@ padding: 100px 0;
 /*PLACERING AF OVERSKRIFT OG TEKST*/
 .specifications-header {
     text-align: left;
-    margin-left: 5%; /* SKABER EN UDVNEDIG AFSTAND FRA VENSTRE SIDE PÅ 5% */
+    margin-left: 5%; /* SKABER EN UDVENDIG AFSTAND FRA VENSTRE SIDE PÅ 5% */
+    color: #005A52;
 }
 
 /*STYLING AF OVERSKRIFT*/
 .specifications-header h2 {
     font-size: 48px;
     font-weight: 700;
-    color: #005A52;
     margin-bottom: 16px;
 }
 
 /*STYLING AF TEKSTEN*/
 .specifications-header p {
     font-size: 26px;
-    font-weight: 400;
-    color: #005A52;
 }
 
 /*CONTAINER TIL PRODUKT OG SPECIFIKATIONER*/
@@ -40,10 +38,10 @@ padding: 100px 0;
 .spec-bracelets {
     position: absolute;
     width: 34%; /*ARMBÅNDENE FYLDER 34% AF CONTAINERENS BREDDE*/
-    height: auto;
+    height: auto; /*BEVARER BILLEDETS PROPORTIONER*/
     top: 50%;
     left: 50%;
-    transform: translate(-50%, -50%); /*CENTRERER SELVE BILLEDET*/
+    transform: translate(-50%, -50%); /*CENTRERER SELVE BILLEDET VANDRET OG LODRET*/
 }
 
 /*PLACERING AF BATTERI*/
@@ -68,7 +66,7 @@ padding: 100px 0;
     width: 31.50%;
     height: auto;
     top: 50%;
-    left: 0.62;
+    left: 0.62%;
     transform: translateY(-50%);
 }
 
@@ -79,7 +77,7 @@ padding: 100px 0;
     height: auto;
     top: 50%;
     right: 4.8%;
-    transform: translateY(-50%);
+    transform: translateY(-50%); /*FLYTTER BILLEDET OP MED 50% AF DETS EGEN HØJDE*/
 }
 
 /*PLACERING AF UDSKIFTELIG REM*/

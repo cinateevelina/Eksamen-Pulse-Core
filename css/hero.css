@@ -12,16 +12,15 @@
 /*BAGGRUNDSVIDEOEN*/
 .hero-video {
    width: 100%;
-   height: 100%;
+   height: 888px;
    object-fit: cover;
-   object-position: center;
    display: block;
 }
 
 /* PLACERING AF TEKST OVEN PÅ VIDEOEN */
 .hero-content {
     position: absolute;
-    top: 50%;
+    top: 54%;
     left: 5%;
     transform: translateY(-50%);
     color: white;
@@ -38,9 +37,6 @@
    font-weight: 700; /*TEKSTENS TYKKELSE*/
    line-height: 1.1; /*AFSTAND MELLEM LINJERNE*/
    text-align: left;
-   margin: 0;
-   padding: 0;
-   color: white;
 }
 
 /*STYLING AF HERO TEKST*/
@@ -49,8 +45,6 @@
    font-weight: 600;
    line-height: 1.2;
    max-width: 700px;
-   margin: 0;
-   padding: 0;
 }
 
 /*FREMHÆVER EN DEL AF HERO-OVERSKRIFTEN*/
@@ -60,7 +54,6 @@
 
 /*STYLING AF EXPLORE KNAP*/
 .hero-content a {
-   display:inline-block;
    background-color:#B6FF5C; 
    color: #005A52; 
    padding: 14px 32px; /*LUFT INDE I KNAPPEN*/
@@ -70,20 +63,19 @@
    text-decoration: none;
    margin-top: 15px;
 
-   border: 1px solid transparent; /*FJERNER BORDEREN, SÅ KNAPPEN IKKE HAR EN KANT*/
+   border: 1px solid transparent; /*FORHINDRER AT KNAPPEN ÆNDRER STØRRELSE VED HOVER*/
 }
 
 /*HOVER EFFEKT PÅ EXPLORE KNAP*/
 .hero-content a:hover {
    background-color: #005A52;
    color: white;
-   border: 1px solid #B6FF5C;
-   text-decoration: none;
+   border-color: #B6FF5C;
 }
 
 .hero-bracelets {
    position: absolute; /*PLACERER BILLEDET OVEN PÅ VIDEOEN*/
-   bottom: 67px; /*SAMME PADDING SOM HERO-SEKTIONEN*/
+   bottom: 0; /*LIGGER I BUNDEN AF VIDEOEN*/
    right: 0;
    width: 400px;
    height: auto;

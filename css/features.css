@@ -8,7 +8,7 @@
 
     /*BAGGRUNDSMØNSTER*/
     background-image: url("../img/features/background.svg");
-    background-size: cover;
+    background-size: cover; /*SKALERER BAGGRUNDSBILLEDET, SÅ DET DÆKKER HELE SEKTIONEN*/
     background-position: center;
     background-repeat: no-repeat;
 }
@@ -16,37 +16,34 @@
 /*PLACERING AF OVERSKRIFT OG TEKST*/
 .features-header {
     text-align: center;
+    color: #005A52;
 }
 
 /*STYLING AF OVERSKRIFT*/
 .features-header h2 {
     font-size: 48px;
     font-weight: 700;
-    color: #005A52;
     margin-bottom: 16px;
 }
 
 /*STYLING AF TEKSTEN*/
 .features-header p {
     font-size: 26px;
-    font-weight: 400;
-    color: #005A52;
 }
 
 /*PLACERING AF KORTENE*/
 .features-carousel {
     display: flex; /*PLACERER KORTENE VANDRET*/
     gap: 32px;
-    overflow-x: auto; /*MULIGGØR SCROLLING*/
+    overflow-x: auto; /*MULIGGØR VANDRET SCROLLING, HVIS KORTENE OVERSKRIDER CONTAINERENS BREDDE*/
     margin-top: 40px; /*AFSTAND MELLEM OVERUNDERSKRIFTEN OG KORTENE*/
     padding: 0 5%; 
 }
 
 /*STYLINGEN AF FEATUREKORT*/
 .feature-card {
-    margin: 0;
     position: relative;
-    flex: 0 0 auto;
+    flex: 0 0 auto; /*FORHINDRER KORTENE I AT VOKSE ELLER SKRUMPE*/
     background-color: white;
     border-radius: 20px;
     padding: 12px;
@@ -82,8 +79,6 @@
 
 /*STYLING AF KORTETS BESKRIVELSE*/
 .feature-card p {
-    font-size: 16px;
-    font-weight: 400;
     color: black;
 }
 
@@ -104,7 +99,6 @@
 
 /*OVERSKRIFT PÅ BAGSIDEN*/
 .feature-back h3 {
-    text-align: left;
     font-size: 24px;
     font-weight: 700;
     margin-bottom: 16px;
