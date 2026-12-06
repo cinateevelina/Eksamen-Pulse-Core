@@ -115,7 +115,7 @@
     color:#005A52;
     width: 260px;
     height: 56px;
-    border-radius: 12px;
+    border-radius: 20px;
     border: 1px solid transparent; /*RESERVERER PLADS TIL KANTEN VED HOVER*/
     font-family: inherit;
     font-size: 20px;
@@ -127,7 +127,7 @@
 #shop-now-button:hover {
     background-color: #005A52;
     color: white;
-    border: #B6FF5C;
+    border-color: #B6FF5C;
 }
 
 
