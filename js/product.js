@@ -53,3 +53,6 @@ colorButtons.forEach(button => { //COLORBUTTONS - INDEHOLDER DE 3 FARVER //FOREA
 
     });
 });
+
+
+
